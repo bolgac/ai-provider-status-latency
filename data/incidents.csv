@@ -1,1 +1,198 @@
 id,provider,title,status,impact,started_at,resolved_at,updated_at
+41E5S3mkTGDfkZuJZH5k,google,Vertex AI Gemini API customers experienced increased error rates when accessing the global endpoint.,resolved,none,2026-02-27T12:37:00Z,2026-02-27T14:35:00Z,2026-03-09T05:25:43Z
+ps_c6afe82ed042fc17,xai,[Grok Bot] Some Grok Bot messages not getting a reply,investigating,none,2026-12-14T23:03:56Z,,2026-12-14T23:03:56Z
+ps_4ef1c61bf31169f0,xai,[Third-party Model Providers] Elevated errors on GPT models,investigating,none,2026-12-14T17:31:57Z,,2026-12-14T17:31:57Z
+ps_3e32036412245933,xai,[Grok Bot: Bot computer] Grok Bot computer tool errors and delays,investigating,none,2026-12-11T16:28:06Z,,2026-12-11T16:28:06Z
+ps_ff669d22e205588a,xai,[Grok Bot] Elevated error rates affecting Grok Bot,investigating,none,2026-12-10T12:54:30Z,,2026-12-10T12:54:30Z
+ps_45bb55f3127cb516,xai,[Grok Build: Review Agents] Bugbot reviews delayed or not completing,investigating,none,2026-12-07T15:16:05Z,,2026-12-07T15:16:05Z
+ps_af5fc9e39d093d61,xai,[Grok Bot] Gmail connector errors in Grok Bot,investigating,none,2026-12-07T14:47:43Z,,2026-12-07T14:47:43Z
+ps_b8d31b3ae0d081ee,xai,[Grok Build: Automations] Degraded performance affecting Grok models,investigating,minor,2026-12-07T08:06:56Z,,2026-12-07T08:06:56Z
+ps_b8d31b3ae0d081ee,xai,[Grok Build: Cloud Agents] Degraded performance affecting Grok models,investigating,minor,2026-12-07T08:06:56Z,,2026-12-07T08:06:56Z
+ps_b8d31b3ae0d081ee,xai,[Grok Build: Terminal UI] Degraded performance affecting Grok models,investigating,minor,2026-12-07T08:06:56Z,,2026-12-07T08:06:56Z
+ps_b8d31b3ae0d081ee,xai,[Grok Build: Desktop] Degraded performance affecting Grok models,investigating,minor,2026-12-07T08:06:56Z,,2026-12-07T08:06:56Z
+ps_cd4d9d35290c3267,xai,[Grok Build: Desktop] Tab completion requests failing,investigating,none,2026-12-05T06:05:47Z,,2026-12-05T06:05:47Z
+ps_28040341f6ffcd7c,xai,[Grok API: Chat] API model outage,investigating,none,2026-12-04T21:52:22Z,,2026-12-04T21:52:22Z
+ps_28040341f6ffcd7c,xai,"[Grok API: Chat (Global, api.x.ai)] API model outage",investigating,none,2026-12-04T21:52:22Z,,2026-12-04T21:52:22Z
+ps_28040341f6ffcd7c,xai,[Grok API: Imagine] API model outage,investigating,none,2026-12-04T21:52:22Z,,2026-12-04T21:52:22Z
+ps_28040341f6ffcd7c,xai,"[Grok API: Chat (US, us.api.x.ai)] API model outage",investigating,none,2026-12-04T21:52:22Z,,2026-12-04T21:52:22Z
+ps_28040341f6ffcd7c,xai,[Grok Bot] API model outage,investigating,none,2026-12-04T21:52:22Z,,2026-12-04T21:52:22Z
+ps_28040341f6ffcd7c,xai,[Grok: grok.com] API model outage,investigating,none,2026-12-04T21:52:22Z,,2026-12-04T21:52:22Z
+ps_2e4f00f2688d228a,xai,[Grok Bot] Google connectors failing in Grok Bot,investigating,none,2026-12-04T07:15:33Z,,2026-12-04T07:15:33Z
+ps_bb3214ac7cb07b60,xai,[Grok Bot: Imagine] Degraded image generation in Grok Bot,investigating,minor,2026-12-04T06:21:51Z,,2026-12-04T06:21:51Z
+ps_5cb862f6c27e93ae,xai,[Origin] Origin Webhooks and PR Page Impacted,investigating,none,2026-11-30T15:12:35Z,,2026-11-30T15:12:35Z
+ps_502521fc26eb22b9,xai,[Grok Build: Automations] Elevated errors affecting chat and agent requests,investigating,none,2026-11-27T15:57:55Z,,2026-11-27T15:57:55Z
+ps_502521fc26eb22b9,xai,[Grok Build: Cloud Agents] Elevated errors affecting chat and agent requests,investigating,none,2026-11-27T15:57:55Z,,2026-11-27T15:57:55Z
+ps_502521fc26eb22b9,xai,[Grok Build: Desktop] Elevated errors affecting chat and agent requests,investigating,none,2026-11-27T15:57:55Z,,2026-11-27T15:57:55Z
+ps_665a368941fa8b5a,xai,"[Grok API: Chat (Global, api.x.ai)] API Document Search Outage",investigating,none,2026-11-27T04:26:05Z,,2026-11-27T04:26:05Z
+ps_9c3a169909dde9f2,xai,[Grok Bot] Degraded Performance Grok Bot,investigating,minor,2026-11-26T10:44:55Z,,2026-11-26T10:44:55Z
+ps_107ced4bd129ed66,xai,[Grok Bot] Degraded performance — Grok Bot inbound email,investigating,minor,2026-11-25T13:57:41Z,,2026-11-25T13:57:41Z
+ps_ce2b4247388345bd,xai,[Grok Build: Desktop] Grok 4.5 Degraded,investigating,minor,2026-11-23T03:02:19Z,,2026-11-23T03:02:19Z
+ps_9bc5a5e59f3188cf,xai,[Grok Build: Agent SDK] Degraded Performance Agent SDK,investigating,minor,2026-11-20T19:26:13Z,,2026-11-20T19:26:13Z
+ps_c953d2fd3da8691b,xai,[Third-party Model Providers] Degraded Gemini 4 Carbon,investigating,minor,2026-11-19T16:01:13Z,,2026-11-19T16:01:13Z
+ps_94275750e294382d,xai,[Grok Build: cursor.com] Elevated errors for some requests,investigating,none,2026-11-12T20:08:15Z,,2026-11-12T20:08:15Z
+ps_94275750e294382d,xai,[Grok Bot] Elevated errors for some requests,investigating,none,2026-11-12T20:08:15Z,,2026-11-12T20:08:15Z
+ps_bf5495b2ac4634a8,xai,[Grok: grok.com] Usage data slow or unavailable for some users.,investigating,none,2026-11-10T18:32:45Z,,2026-11-10T18:32:45Z
+ps_36cccee22d7e0c91,xai,[Grok Build: Automations] Elevated errors for OpenAI model requests,investigating,none,2026-11-09T23:10:16Z,,2026-11-09T23:10:16Z
+ps_36cccee22d7e0c91,xai,[Grok Build: Cloud Agents] Elevated errors for OpenAI model requests,investigating,none,2026-11-09T23:10:16Z,,2026-11-09T23:10:16Z
+ps_36cccee22d7e0c91,xai,[Grok Build: Terminal UI] Elevated errors for OpenAI model requests,investigating,none,2026-11-09T23:10:16Z,,2026-11-09T23:10:16Z
+ps_36cccee22d7e0c91,xai,[Grok Build: Desktop] Elevated errors for OpenAI model requests,investigating,none,2026-11-09T23:10:16Z,,2026-11-09T23:10:16Z
+ps_36cccee22d7e0c91,xai,[Third-party Model Providers] Elevated errors for OpenAI model requests,investigating,none,2026-11-09T23:10:16Z,,2026-11-09T23:10:16Z
+ps_9a160a3b12ec99d1,xai,[Grok Bot] Grok Bot is currently degraded,investigating,minor,2026-11-06T13:57:57Z,,2026-11-06T13:57:57Z
+ps_183910c201a91593,xai,[Grok Bot] Computer use in Grok Bot fails for users in a few regions.,investigating,none,2026-11-06T11:49:46Z,,2026-11-06T11:49:46Z
+ps_78783e1b35b98b43,xai,[Grok Build: Automations] composer-2.5 degraded,investigating,minor,2026-11-05T15:06:52Z,,2026-11-05T15:06:52Z
+ps_78783e1b35b98b43,xai,[Grok Build: Cloud Agents] composer-2.5 degraded,investigating,minor,2026-11-05T15:06:52Z,,2026-11-05T15:06:52Z
+ps_78783e1b35b98b43,xai,[Grok Build: Terminal UI] composer-2.5 degraded,investigating,minor,2026-11-05T15:06:52Z,,2026-11-05T15:06:52Z
+ps_78783e1b35b98b43,xai,[Grok Build: Desktop] composer-2.5 degraded,investigating,minor,2026-11-05T15:06:52Z,,2026-11-05T15:06:52Z
+ps_78783e1b35b98b43,xai,[Grok Build: iOS] composer-2.5 degraded,investigating,minor,2026-11-05T15:06:52Z,,2026-11-05T15:06:52Z
+ps_78783e1b35b98b43,xai,[Grok Build: Review Agents (Bugbot)] composer-2.5 degraded,investigating,minor,2026-11-05T15:06:52Z,,2026-11-05T15:06:52Z
+ps_c0cee9e504398968,xai,[Grok Bot] Degraded Performance - Grok Bot,investigating,minor,2026-11-05T00:34:40Z,,2026-11-05T00:34:40Z
+ps_b88ca87004b1d3b9,xai,"[Grok Build: Cloud Agents] 3 ""Slow clones from GH due to Github degradation""",investigating,none,2026-11-03T21:40:43Z,,2026-11-03T21:40:43Z
+ps_b88ca87004b1d3b9,xai,"[Grok Build: Review Agents (Bugbot)] 3 ""Slow clones from GH due to Github degradation""",investigating,none,2026-11-03T21:40:43Z,,2026-11-03T21:40:43Z
+ps_dece7cc03ecef152,xai,[Grok Build: Desktop] Issues with source control integrations,investigating,none,2026-11-02T09:09:29Z,,2026-11-02T09:09:29Z
+ps_dece7cc03ecef152,xai,[Grok Bot] Issues with source control integrations,investigating,none,2026-11-02T09:09:29Z,,2026-11-02T09:09:29Z
+ps_838fe2a3a154acfa,xai,[Grok Build: cursor.com] Service Degradation - Billing and Usage Dashboard,investigating,none,2026-11-01T05:38:43Z,,2026-11-01T05:38:43Z
+ps_838fe2a3a154acfa,xai,[Grok Build: Dashboard] Service Degradation - Billing and Usage Dashboard,investigating,none,2026-11-01T05:38:43Z,,2026-11-01T05:38:43Z
+ps_061cf14060aff263,xai,[Grok Build: Automations] Multiple services degraded,investigating,minor,2026-10-31T06:04:02Z,,2026-10-31T06:04:02Z
+ps_061cf14060aff263,xai,[Grok Build: Cloud Agents] Multiple services degraded,investigating,minor,2026-10-31T06:04:02Z,,2026-10-31T06:04:02Z
+ps_061cf14060aff263,xai,[Grok Build: cursor.com] Multiple services degraded,investigating,minor,2026-10-31T06:04:02Z,,2026-10-31T06:04:02Z
+ps_061cf14060aff263,xai,[Grok Bot] Multiple services degraded,investigating,minor,2026-10-31T06:04:02Z,,2026-10-31T06:04:02Z
+ps_d1d05831fabe8abf,xai,[Grok: Android] Grok Degradation,investigating,none,2026-10-30T01:45:19Z,,2026-10-30T01:45:19Z
+ps_d1d05831fabe8abf,xai,[Grok: grok.com] Grok Degradation,investigating,none,2026-10-30T01:45:19Z,,2026-10-30T01:45:19Z
+ps_d1d05831fabe8abf,xai,[Grok: Imagine] Grok Degradation,investigating,none,2026-10-30T01:45:19Z,,2026-10-30T01:45:19Z
+ps_d1d05831fabe8abf,xai,[Grok: iOS] Grok Degradation,investigating,none,2026-10-30T01:45:19Z,,2026-10-30T01:45:19Z
+ps_d1d05831fabe8abf,xai,[Grok: Voice] Grok Degradation,investigating,none,2026-10-30T01:45:19Z,,2026-10-30T01:45:19Z
+ps_e5eb22a9954466c4,xai,[Grok Bot] Auto Review Degradation,investigating,none,2026-10-29T23:44:42Z,,2026-10-29T23:44:42Z
+ps_35b661ea1cde5cbc,xai,[Grok Build: Automations] Cloud Agent Degradation,investigating,none,2026-10-29T23:29:27Z,,2026-10-29T23:29:27Z
+ps_35b661ea1cde5cbc,xai,[Grok Build: Cloud Agents] Cloud Agent Degradation,investigating,none,2026-10-29T23:29:27Z,,2026-10-29T23:29:27Z
+ps_35b661ea1cde5cbc,xai,[Grok Build: Desktop] Cloud Agent Degradation,investigating,none,2026-10-29T23:29:27Z,,2026-10-29T23:29:27Z
+ps_ad31c985bfc193b9,xai,[Grok Build: Desktop] Investigating Service Degradation with VS Code Extensions,investigating,none,2026-10-29T21:38:10Z,,2026-10-29T21:38:10Z
+ps_95a4f0b2be913452,xai,[Grok Build: Automations] Degraded performance — Origin and Cloud Agents,investigating,minor,2026-10-29T09:01:50Z,,2026-10-29T09:01:50Z
+ps_95a4f0b2be913452,xai,[Grok Build: Cloud Agents] Degraded performance — Origin and Cloud Agents,investigating,minor,2026-10-29T09:01:50Z,,2026-10-29T09:01:50Z
+ps_95a4f0b2be913452,xai,[Grok Bot] Degraded performance — Origin and Cloud Agents,investigating,minor,2026-10-29T09:01:50Z,,2026-10-29T09:01:50Z
+ps_95a4f0b2be913452,xai,[Origin] Degraded performance — Origin and Cloud Agents,investigating,minor,2026-10-29T09:01:50Z,,2026-10-29T09:01:50Z
+ps_95a4f0b2be913452,xai,[Grok Build: Review Agents] Degraded performance — Origin and Cloud Agents,investigating,minor,2026-10-29T09:01:50Z,,2026-10-29T09:01:50Z
+ps_95a4f0b2be913452,xai,[Grok Build: Review Agents (Bugbot)] Degraded performance — Origin and Cloud Agents,investigating,minor,2026-10-29T09:01:50Z,,2026-10-29T09:01:50Z
+ps_d25569b21cabd283,xai,[Grok Build: Automations] Multiple services degraded,investigating,minor,2026-10-28T21:15:10Z,,2026-10-28T21:15:10Z
+ps_d25569b21cabd283,xai,[Grok Build: Cloud Agents] Multiple services degraded,investigating,minor,2026-10-28T21:15:10Z,,2026-10-28T21:15:10Z
+ps_d25569b21cabd283,xai,[Grok Bot] Multiple services degraded,investigating,minor,2026-10-28T21:15:10Z,,2026-10-28T21:15:10Z
+ps_d25569b21cabd283,xai,[Origin] Multiple services degraded,investigating,minor,2026-10-28T21:15:10Z,,2026-10-28T21:15:10Z
+ps_d25569b21cabd283,xai,[Grok Build: Review Agents (Bugbot)] Multiple services degraded,investigating,minor,2026-10-28T21:15:10Z,,2026-10-28T21:15:10Z
+ps_45622ec185897742,xai,[Grok Bot] Delayed responses in Grok Bot,investigating,none,2026-10-27T20:33:09Z,,2026-10-27T20:33:09Z
+ps_7e6bd6bbd3e53c30,xai,[Grok Build: Automations] Elevated errors affecting repository integrations,investigating,none,2026-10-27T07:33:08Z,,2026-10-27T07:33:08Z
+ps_7e6bd6bbd3e53c30,xai,[Grok Build: Cloud Agents] Elevated errors affecting repository integrations,investigating,none,2026-10-27T07:33:08Z,,2026-10-27T07:33:08Z
+ps_7e6bd6bbd3e53c30,xai,[Origin] Elevated errors affecting repository integrations,investigating,none,2026-10-27T07:33:08Z,,2026-10-27T07:33:08Z
+ps_7e6bd6bbd3e53c30,xai,[Grok Build: Review Agents] Elevated errors affecting repository integrations,investigating,none,2026-10-27T07:33:08Z,,2026-10-27T07:33:08Z
+ps_7e6bd6bbd3e53c30,xai,[Grok Build: Review Agents (Bugbot)] Elevated errors affecting repository integrations,investigating,none,2026-10-27T07:33:08Z,,2026-10-27T07:33:08Z
+ps_3e59314c94d41d47,xai,[Grok Build: cursor.com] Payment System Sync Issues,investigating,none,2026-10-27T00:19:53Z,,2026-10-27T00:19:53Z
+ps_67a789782eda77b3,xai,[Grok Build: Automations] Degraded agent personalization and codebase sync,investigating,minor,2026-10-26T22:02:31Z,,2026-10-26T22:02:31Z
+ps_67a789782eda77b3,xai,[Grok Build: Cloud Agents] Degraded agent personalization and codebase sync,investigating,minor,2026-10-26T22:02:31Z,,2026-10-26T22:02:31Z
+ps_67a789782eda77b3,xai,[Grok Build: Terminal UI] Degraded agent personalization and codebase sync,investigating,minor,2026-10-26T22:02:31Z,,2026-10-26T22:02:31Z
+ps_67a789782eda77b3,xai,[Grok Build: Desktop] Degraded agent personalization and codebase sync,investigating,minor,2026-10-26T22:02:31Z,,2026-10-26T22:02:31Z
+tf5vxc32161d,xai,[Third-party Model Providers] Elevated errors for Claude Sonnet 5.5,investigating,none,2026-10-26T14:02:00Z,,2026-10-26T14:02:00Z
+ps_1bf7caceaa5f7a94,xai,"[Grok API: Chat (Global, api.x.ai)] Degraded Model Performance",investigating,minor,2026-10-24T00:03:44Z,,2026-10-24T00:03:44Z
+ps_1bf7caceaa5f7a94,xai,[Grok Build: Terminal UI] Degraded Model Performance,investigating,minor,2026-10-24T00:03:44Z,,2026-10-24T00:03:44Z
+z1rz4fcd48j6,xai,[Grok Build: Automations] Investigating service outage - Grok models unavailable,investigating,critical,2026-10-23T23:39:03Z,,2026-10-23T23:39:03Z
+z1rz4fcd48j6,xai,[Grok Build: Cloud Agents] Investigating service outage - Grok models unavailable,investigating,critical,2026-10-23T23:39:03Z,,2026-10-23T23:39:03Z
+z1rz4fcd48j6,xai,[Grok Build: Terminal UI] Investigating service outage - Grok models unavailable,investigating,critical,2026-10-23T23:39:03Z,,2026-10-23T23:39:03Z
+z1rz4fcd48j6,xai,[Grok Build: cursor.com] Investigating service outage - Grok models unavailable,investigating,critical,2026-10-23T23:39:03Z,,2026-10-23T23:39:03Z
+z1rz4fcd48j6,xai,[Grok Build: Desktop] Investigating service outage - Grok models unavailable,investigating,critical,2026-10-23T23:39:03Z,,2026-10-23T23:39:03Z
+z1rz4fcd48j6,xai,[Grok Build: iOS] Investigating service outage - Grok models unavailable,investigating,critical,2026-10-23T23:39:03Z,,2026-10-23T23:39:03Z
+z1rz4fcd48j6,xai,[Grok Bot] Investigating service outage - Grok models unavailable,investigating,critical,2026-10-23T23:39:03Z,,2026-10-23T23:39:03Z
+691lnxhmwgs6,xai,[Grok Build: Cloud Agents] Elevated errors for Bitbucket Cloud integrations,investigating,none,2026-10-21T17:40:17Z,,2026-10-21T17:40:17Z
+691lnxhmwgs6,xai,[Grok Build: Review Agents] Elevated errors for Bitbucket Cloud integrations,investigating,none,2026-10-21T17:40:17Z,,2026-10-21T17:40:17Z
+qy67qt0s4n18,xai,[Grok Build: cursor.com] Investigating service degradation,investigating,none,2026-10-21T15:46:15Z,,2026-10-21T15:46:15Z
+qy67qt0s4n18,xai,[Grok Bot] Investigating service degradation,investigating,none,2026-10-21T15:46:15Z,,2026-10-21T15:46:15Z
+ysjcf4lrs5y0,xai,[Third-party Model Providers] Investigating service degradation,investigating,none,2026-10-21T10:37:17Z,,2026-10-21T10:37:17Z
+c30f94k6rtrp,xai,[Grok Bot] Investigating service degradation — Grok Bot,investigating,none,2026-10-19T18:09:57Z,,2026-10-19T18:09:57Z
+48bg6xqptq72,xai,[Grok Bot] Investigating service degradation — Grok Bot,investigating,none,2026-10-19T16:15:04Z,,2026-10-19T16:15:04Z
+fhvjq1tr18sl,xai,[Third-party Model Providers] Investigating service degradation,investigating,none,2026-10-19T13:24:52Z,,2026-10-19T13:24:52Z
+h76w09vs1vqq,xai,[Grok Build: Cloud Agents] Elevated errors affecting Grok models,investigating,none,2026-10-15T22:25:11Z,,2026-10-15T22:25:11Z
+h76w09vs1vqq,xai,[Grok Build: Terminal UI] Elevated errors affecting Grok models,investigating,none,2026-10-15T22:25:11Z,,2026-10-15T22:25:11Z
+h76w09vs1vqq,xai,[Grok Build: Desktop] Elevated errors affecting Grok models,investigating,none,2026-10-15T22:25:11Z,,2026-10-15T22:25:11Z
+h76w09vs1vqq,xai,[Grok Build: iOS] Elevated errors affecting Grok models,investigating,none,2026-10-15T22:25:11Z,,2026-10-15T22:25:11Z
+6y0yq43mvwg2,xai,[Grok Bot] Investigating service degradation — Grok Bot,investigating,none,2026-10-14T15:46:23Z,,2026-10-14T15:46:23Z
+bg1b759jsjqf,xai,[Grok Bot] Grok Bot routines not triggering,investigating,none,2026-10-13T21:13:09Z,,2026-10-13T21:13:09Z
+8nlyd6t95xjm,xai,[Grok Build: Automations] Degraded performance and errors across Cursor services,investigating,minor,2026-10-13T00:22:00Z,,2026-10-13T00:22:00Z
+8nlyd6t95xjm,xai,[Grok Build: Cloud Agents] Degraded performance and errors across Cursor services,investigating,minor,2026-10-13T00:22:00Z,,2026-10-13T00:22:00Z
+8nlyd6t95xjm,xai,[Grok Build: Terminal UI] Degraded performance and errors across Cursor services,investigating,minor,2026-10-13T00:22:00Z,,2026-10-13T00:22:00Z
+8nlyd6t95xjm,xai,[Grok Build: cursor.com] Degraded performance and errors across Cursor services,investigating,minor,2026-10-13T00:22:00Z,,2026-10-13T00:22:00Z
+8nlyd6t95xjm,xai,[Grok Build: Desktop] Degraded performance and errors across Cursor services,investigating,minor,2026-10-13T00:22:00Z,,2026-10-13T00:22:00Z
+8nlyd6t95xjm,xai,[Grok Build: iOS] Degraded performance and errors across Cursor services,investigating,minor,2026-10-13T00:22:00Z,,2026-10-13T00:22:00Z
+8nlyd6t95xjm,xai,[Grok Bot] Degraded performance and errors across Cursor services,investigating,minor,2026-10-13T00:22:00Z,,2026-10-13T00:22:00Z
+8nlyd6t95xjm,xai,[Origin] Degraded performance and errors across Cursor services,investigating,minor,2026-10-13T00:22:00Z,,2026-10-13T00:22:00Z
+8nlyd6t95xjm,xai,[Grok Build: Review Agents] Degraded performance and errors across Cursor services,investigating,minor,2026-10-13T00:22:00Z,,2026-10-13T00:22:00Z
+gh45ycs0zs0g,xai,[Grok Build: Cloud Agents] Investigating service degradation — Cloud Agents and Grok Bot,investigating,none,2026-10-09T22:37:52Z,,2026-10-09T22:37:52Z
+gh45ycs0zs0g,xai,[Grok Bot] Investigating service degradation — Cloud Agents and Grok Bot,investigating,none,2026-10-09T22:37:52Z,,2026-10-09T22:37:52Z
+ktfzb72q01z5,xai,[Grok Build: Cloud Agents] Investigating service degradation — Cloud Agents,investigating,none,2026-10-09T21:31:17Z,,2026-10-09T21:31:17Z
+25l5bm6rdrb6,xai,[Third-party Model Providers] Elevated errors affecting Opus 5.5,investigating,none,2026-10-08T19:52:44Z,,2026-10-08T19:52:44Z
+x4mnlflpqc4w,xai,[Third-party Model Providers] Opus 5.5 is Experiencing 429s,investigating,none,2026-10-08T13:54:56Z,,2026-10-08T13:54:56Z
+p7fmcg2j968f,xai,[Grok Bot] Investigating service degradation — Grok Bot,investigating,none,2026-10-07T15:59:32Z,,2026-10-07T15:59:32Z
+ps_d022a635bce02f4a,xai,[Grok: grok.com] grok.com,investigating,none,2026-10-07T00:24:33Z,,2026-10-07T00:24:33Z
+lft9b2dfmfsy,xai,[Grok Build: Cloud Agents] Investigating service degradation — Cloud Agents,investigating,none,2026-10-06T22:48:00Z,,2026-10-06T22:48:00Z
+lft9b2dfmfsy,xai,[Grok Bot] Investigating service degradation — Cloud Agents,investigating,none,2026-10-06T22:48:00Z,,2026-10-06T22:48:00Z
+bccntkmymws0,xai,[Grok Build: Cloud Agents] Investigating service degradation — Cloud Agents and Grok Bot,investigating,none,2026-10-06T19:27:23Z,,2026-10-06T19:27:23Z
+bccntkmymws0,xai,[Grok Bot] Investigating service degradation — Cloud Agents and Grok Bot,investigating,none,2026-10-06T19:27:23Z,,2026-10-06T19:27:23Z
+ps_f64984fa7d669b08,xai,[Grok API: Voice] Enterprise Voice Degraded,investigating,minor,2026-10-06T19:03:00Z,,2026-10-06T19:03:00Z
+xgj4x58k55dx,xai,[Grok Build: Review Agents] Investigating service degradation — Security Reviewer Agents,investigating,none,2026-10-06T17:49:30Z,,2026-10-06T17:49:30Z
+w865g74p3k6g,xai,[Third-party Model Providers] Elevated errors affecting Anthropic models,investigating,none,2026-10-06T12:40:51Z,,2026-10-06T12:40:51Z
+tjs10pzx9qxg,xai,[Grok Bot] Investigating service degradation — Grok Bot and Review Agents,investigating,none,2026-10-03T06:50:57Z,,2026-10-03T06:50:57Z
+tjs10pzx9qxg,xai,[Grok Build: Review Agents] Investigating service degradation — Grok Bot and Review Agents,investigating,none,2026-10-03T06:50:57Z,,2026-10-03T06:50:57Z
+dk1g1h4q8yf8,xai,[Grok Build: Cloud Agents] Investigating service degradation - xAI models,investigating,none,2026-09-29T19:43:08Z,,2026-09-29T19:43:08Z
+dk1g1h4q8yf8,xai,[Grok Build: Terminal UI] Investigating service degradation - xAI models,investigating,none,2026-09-29T19:43:08Z,,2026-09-29T19:43:08Z
+dk1g1h4q8yf8,xai,[Grok Build: Desktop] Investigating service degradation - xAI models,investigating,none,2026-09-29T19:43:08Z,,2026-09-29T19:43:08Z
+dk1g1h4q8yf8,xai,[Grok Build: iOS] Investigating service degradation - xAI models,investigating,none,2026-09-29T19:43:08Z,,2026-09-29T19:43:08Z
+dk1g1h4q8yf8,xai,[Grok Bot] Investigating service degradation - xAI models,investigating,none,2026-09-29T19:43:08Z,,2026-09-29T19:43:08Z
+jb59kzth2pwf,xai,[Grok Build: Cloud Agents] Investigating service degradation — Cloud Agents and Grok Bot,investigating,none,2026-09-29T14:25:00Z,,2026-09-29T14:25:00Z
+jb59kzth2pwf,xai,[Grok Bot] Investigating service degradation — Cloud Agents and Grok Bot,investigating,none,2026-09-29T14:25:00Z,,2026-09-29T14:25:00Z
+x2g19tzq27sg,xai,[Grok Bot] Investigating service degradation — Grok Bot,investigating,none,2026-09-28T20:23:05Z,,2026-09-28T20:23:05Z
+bfcck6qks18q,xai,[Grok Bot] Investigating service degradation — Grok Bot,investigating,none,2026-09-25T23:47:29Z,,2026-09-25T23:47:29Z
+n540z31sbqp6,xai,[Grok Bot] Investigating service degradation — Grok Bot,investigating,none,2026-09-25T05:17:29Z,,2026-09-25T05:17:29Z
+wkjw4b51h1yq,xai,[Grok Build: Automations] Investigating service degradation - Grok 4.7,investigating,none,2026-09-23T20:28:02Z,,2026-09-23T20:28:02Z
+wkjw4b51h1yq,xai,[Grok Build: Cloud Agents] Investigating service degradation - Grok 4.7,investigating,none,2026-09-23T20:28:02Z,,2026-09-23T20:28:02Z
+wkjw4b51h1yq,xai,[Grok Build: Terminal UI] Investigating service degradation - Grok 4.7,investigating,none,2026-09-23T20:28:02Z,,2026-09-23T20:28:02Z
+wkjw4b51h1yq,xai,[Grok Build: Desktop] Investigating service degradation - Grok 4.7,investigating,none,2026-09-23T20:28:02Z,,2026-09-23T20:28:02Z
+wkjw4b51h1yq,xai,[Grok Build: iOS] Investigating service degradation - Grok 4.7,investigating,none,2026-09-23T20:28:02Z,,2026-09-23T20:28:02Z
+lh1fpdkb4kcp,xai,[Grok Build: Cloud Agents] Investigating — Cloud Agent Dockerfile Builds,investigating,none,2026-09-23T17:14:16Z,,2026-09-23T17:14:16Z
+0cn36t8pvhfj,xai,[Grok Build: Automations] Investigating service degradation — Automations and Cloud Agents w/ Grok 4.7,investigating,none,2026-09-22T13:02:04Z,,2026-09-22T13:02:04Z
+0cn36t8pvhfj,xai,[Grok Build: Cloud Agents] Investigating service degradation — Automations and Cloud Agents w/ Grok 4.7,investigating,none,2026-09-22T13:02:04Z,,2026-09-22T13:02:04Z
+ymdqwbhcc85q,xai,[Grok Build: Automations] Investigating service degradation,investigating,none,2026-09-22T01:07:24Z,,2026-09-22T01:07:24Z
+ymdqwbhcc85q,xai,[Grok Build: Cloud Agents] Investigating service degradation,investigating,none,2026-09-22T01:07:24Z,,2026-09-22T01:07:24Z
+ymdqwbhcc85q,xai,[Grok Build: Terminal UI] Investigating service degradation,investigating,none,2026-09-22T01:07:24Z,,2026-09-22T01:07:24Z
+ymdqwbhcc85q,xai,[Grok Build: Desktop] Investigating service degradation,investigating,none,2026-09-22T01:07:24Z,,2026-09-22T01:07:24Z
+ymdqwbhcc85q,xai,[Grok Build: iOS] Investigating service degradation,investigating,none,2026-09-22T01:07:24Z,,2026-09-22T01:07:24Z
+INC578e0bc8,xai,"[Grok API: Chat (Global, api.x.ai)] Outages across API, Grok.com, and Grok Build",investigating,none,2026-09-22T01:02:42Z,,2026-09-22T01:02:42Z
+INC578e0bc8,xai,"[Grok API: Chat (US, us.api.x.ai)] Outages across API, Grok.com, and Grok Build",investigating,none,2026-09-22T01:02:42Z,,2026-09-22T01:02:42Z
+INC578e0bc8,xai,"[Grok (Build)] Outages across API, Grok.com, and Grok Build",investigating,none,2026-09-22T01:02:42Z,,2026-09-22T01:02:42Z
+INC578e0bc8,xai,"[Grok: grok.com] Outages across API, Grok.com, and Grok Build",investigating,none,2026-09-22T01:02:42Z,,2026-09-22T01:02:42Z
+9lzqc8vy6jjj,xai,[Grok Build: Automations] Investigating service degradation,investigating,none,2026-09-21T06:39:00Z,,2026-09-21T06:39:00Z
+9lzqc8vy6jjj,xai,[Grok Build: Cloud Agents] Investigating service degradation,investigating,none,2026-09-21T06:39:00Z,,2026-09-21T06:39:00Z
+9lzqc8vy6jjj,xai,[Grok Build: Terminal UI] Investigating service degradation,investigating,none,2026-09-21T06:39:00Z,,2026-09-21T06:39:00Z
+9lzqc8vy6jjj,xai,[Grok Build: Desktop] Investigating service degradation,investigating,none,2026-09-21T06:39:00Z,,2026-09-21T06:39:00Z
+9lzqc8vy6jjj,xai,[Grok Build: iOS] Investigating service degradation,investigating,none,2026-09-21T06:39:00Z,,2026-09-21T06:39:00Z
+r44l5qk34kj1,xai,[Grok Build: cursor.com] Sign-in and dashboard errors for some users,investigating,none,2026-09-18T23:02:10Z,,2026-09-18T23:02:10Z
+14xbn0wxbpdb,xai,[Grok Bot] Investigating service degradation — Grok Bot,investigating,none,2026-09-18T17:19:03Z,,2026-09-18T17:19:03Z
+3slwgs0612sc,xai,[Grok Bot] Investigating service degradation — Grok Bot,investigating,none,2026-09-18T11:37:50Z,,2026-09-18T11:37:50Z
+jdm0j510q78b,xai,[Grok Build: Automations] Investigating service degradation — Cloud Agents and Automations,investigating,none,2026-09-17T15:20:00Z,,2026-09-17T15:20:00Z
+jdm0j510q78b,xai,[Grok Build: Cloud Agents] Investigating service degradation — Cloud Agents and Automations,investigating,none,2026-09-17T15:20:00Z,,2026-09-17T15:20:00Z
+jdm0j510q78b,xai,[Grok Bot] Investigating service degradation — Cloud Agents and Automations,investigating,none,2026-09-17T15:20:00Z,,2026-09-17T15:20:00Z
+jdm0j510q78b,xai,[Grok Build: Review Agents] Investigating service degradation — Cloud Agents and Automations,investigating,none,2026-09-17T15:20:00Z,,2026-09-17T15:20:00Z
+urn:flashduty:change:7388215969500,deepseek,DeepSeek API 部分中断（DeepSeek API Partially Unavailable）,resolved,none,2026-12-15T11:10:13Z,2026-12-15T11:10:13Z,2026-12-15T11:10:13Z
+urn:flashduty:change:7387201450716,deepseek,DeepSeek 网页 部分中断（DeepSeek Web Partially Unavailable）,resolved,none,2026-12-15T05:39:58Z,2026-12-15T05:39:58Z,2026-12-15T05:39:58Z
+urn:flashduty:change:7369300194456,deepseek,DeepSeek 网页/API 性能下降（DeepSeek Web/API Degraded Performance）,resolved,none,2026-12-11T04:32:34Z,2026-12-11T04:32:34Z,2026-12-11T04:32:34Z
+urn:flashduty:change:7341763777072,deepseek,搜索服务异常（Search Service Error）,resolved,none,2026-12-04T23:09:03Z,2026-12-04T23:09:03Z,2026-12-04T23:09:03Z
+urn:flashduty:change:7337214859312,deepseek,DeepSeek 网页/Chat 性能下降（DeepSeek Web/Chat Degraded Performance）,resolved,none,2026-12-03T22:28:17Z,2026-12-03T22:28:17Z,2026-12-03T22:28:17Z
+urn:flashduty:change:7325565294107,deepseek,DeepSeek 平台服务不可用 （DeepSeek Platform Service is not available）,resolved,none,2026-12-01T07:16:07Z,2026-12-01T07:16:07Z,2026-12-01T07:16:07Z
+urn:flashduty:change:7297926596703,deepseek,DeepSeek API 性能下降（DeepSeek API Degraded Performance）,resolved,none,2026-11-25T01:10:00Z,2026-11-25T01:10:00Z,2026-11-25T01:10:00Z
+urn:flashduty:change:7252143961119,deepseek,DeepSeek 网页/Chat 性能下降（DeepSeek Web/Chat Degraded Performance）,resolved,none,2026-11-14T16:53:58Z,2026-11-14T16:53:58Z,2026-11-14T16:53:58Z
+urn:flashduty:change:7219383236287,deepseek,DeepSeek 网页/API 部分中断（DeepSeek Web/API Partially Unavailable）,resolved,none,2026-11-07T07:11:38Z,2026-11-07T07:11:38Z,2026-11-07T07:11:38Z
+urn:flashduty:change:7202016104287,deepseek,DeepSeek 网页/API 部分中断（DeepSeek Web/API Partially Unavailable）,resolved,none,2026-11-03T08:58:16Z,2026-11-03T08:58:16Z,2026-11-03T08:58:16Z
+urn:flashduty:change:7170710513287,deepseek,DeepSeek API 性能下降（DeepSeek API Degraded Performance）,resolved,none,2026-10-27T07:07:39Z,2026-10-27T07:07:39Z,2026-10-27T07:07:39Z
+urn:flashduty:change:7140152117287,deepseek,搜索服务异常（Search service error）,resolved,none,2026-10-20T09:20:15Z,2026-10-20T09:20:15Z,2026-10-20T09:20:15Z
+urn:flashduty:change:7116348214287,deepseek,DeepSeek 网页/API 部分中断（DeepSeek Web/API Partially Unavailable）,resolved,none,2026-10-15T00:11:35Z,2026-10-15T00:11:35Z,2026-10-15T00:11:35Z
+urn:flashduty:change:7104277696287,deepseek,DeepSeek 网页/API 性能下降（DeepSeek Web/API Degraded Performance）,resolved,none,2026-10-12T06:42:23Z,2026-10-12T06:42:23Z,2026-10-12T06:42:23Z
+urn:flashduty:change:7103794822287,deepseek,DeepSeek 网页=部分中断（DeepSeek Web Partially Unavailable）,resolved,none,2026-10-12T04:05:12Z,2026-10-12T04:05:12Z,2026-10-12T04:05:12Z
+urn:flashduty:change:7086651324287,deepseek,DeepSeek 网页/API 性能下降（DeepSeek Web/API Degraded Performance）,resolved,none,2026-10-08T07:04:38Z,2026-10-08T07:04:38Z,2026-10-08T07:04:38Z
+urn:flashduty:change:7058006316287,deepseek,DeepSeek 网页/API 性能下降（DeepSeek Web/API Degraded Performance）,resolved,none,2026-10-01T19:40:05Z,2026-10-01T19:40:05Z,2026-10-01T19:40:05Z
+urn:flashduty:change:7023110499287,deepseek,DeepSeek 网页/API 性能下降（DeepSeek Web/API Degraded Performance）,resolved,none,2026-09-23T22:20:46Z,2026-09-23T22:20:46Z,2026-09-23T22:20:46Z
+urn:flashduty:change:7020391134287,deepseek,DeepSeek 网页/API 性能下降（DeepSeek Web/API Degraded Performance）,resolved,none,2026-09-23T07:35:33Z,2026-09-23T07:35:33Z,2026-09-23T07:35:33Z
+urn:flashduty:change:7007335047287,deepseek,DeepSeek 网页/API 性能下降（DeepSeek Web/API Degraded Performance）,resolved,none,2026-09-20T08:45:32Z,2026-09-20T08:45:32Z,2026-09-20T08:45:32Z
