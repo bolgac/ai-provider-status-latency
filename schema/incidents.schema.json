@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/bolgac/ai-provider-status-latency/schema/incidents.schema.json",
+  "title": "AI Provider Incidents Snapshot",
+  "type": "object",
+  "required": ["updated_at", "count", "incidents"],
+  "additionalProperties": false,
+  "properties": {
+    "updated_at": { "type": "string", "format": "date-time" },
+    "count": { "type": "integer", "minimum": 0 },
+    "incidents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "provider",
+          "title",
+          "status",
+          "impact",
+          "started_at",
+          "resolved_at",
+          "updated_at"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string" },
+          "provider": { "type": "string", "minLength": 1 },
+          "title": { "type": "string" },
+          "status": { "type": "string" },
+          "impact": { "type": "string" },
+          "started_at": { "type": ["string", "null"], "format": "date-time" },
+          "resolved_at": { "type": ["string", "null"], "format": "date-time" },
+          "updated_at": { "type": "string", "format": "date-time" }
+        }
+      }
+    }
+  }
+}

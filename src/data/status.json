@@ -1,0 +1,19 @@
+{
+  "updated_at": "2026-12-16T16:31:34Z",
+  "checked_at": "2026-12-16T16:31:34Z",
+  "count": 1,
+  "providers": [
+    {
+      "provider": "deepseek",
+      "name": "DeepSeek",
+      "status": "operational",
+      "is_available": true,
+      "latency_ms": 425.43,
+      "incident_count": 0,
+      "active_incident_title": null,
+      "degraded_components": [],
+      "checked_at": "2026-12-16T16:31:34Z",
+      "updated_at": "2026-12-16T16:31:34Z"
+    }
+  ]
+}

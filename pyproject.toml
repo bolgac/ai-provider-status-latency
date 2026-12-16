@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-provider-status-latency"
+version = "1.0.0"
+description = "Zero-dependency Python library & CLI for tracking AI/LLM provider status, incidents, and latency."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "bolgac" }]
+keywords = ["ai", "llm", "status", "latency", "monitoring", "openai", "anthropic", "gemini", "xai"]
+dependencies = []
+
+[project.scripts]
+ai-status = "ai_provider_status.cli:main"
+ai-status-check = "ai_provider_status.check:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ai_provider_status = ["py.typed"]
