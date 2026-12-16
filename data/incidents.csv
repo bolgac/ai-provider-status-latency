@@ -172,10 +172,6 @@ INC578e0bc8,xai,"[Grok: grok.com] Outages across API, Grok.com, and Grok Build",
 r44l5qk34kj1,xai,[Grok Build: cursor.com] Sign-in and dashboard errors for some users,investigating,none,2026-09-18T23:02:10Z,,2026-09-18T23:02:10Z
 14xbn0wxbpdb,xai,[Grok Bot] Investigating service degradation — Grok Bot,investigating,none,2026-09-18T17:19:03Z,,2026-09-18T17:19:03Z
 3slwgs0612sc,xai,[Grok Bot] Investigating service degradation — Grok Bot,investigating,none,2026-09-18T11:37:50Z,,2026-09-18T11:37:50Z
-jdm0j510q78b,xai,[Grok Build: Automations] Investigating service degradation — Cloud Agents and Automations,investigating,none,2026-09-17T15:20:00Z,,2026-09-17T15:20:00Z
-jdm0j510q78b,xai,[Grok Build: Cloud Agents] Investigating service degradation — Cloud Agents and Automations,investigating,none,2026-09-17T15:20:00Z,,2026-09-17T15:20:00Z
-jdm0j510q78b,xai,[Grok Bot] Investigating service degradation — Cloud Agents and Automations,investigating,none,2026-09-17T15:20:00Z,,2026-09-17T15:20:00Z
-jdm0j510q78b,xai,[Grok Build: Review Agents] Investigating service degradation — Cloud Agents and Automations,investigating,none,2026-09-17T15:20:00Z,,2026-09-17T15:20:00Z
 urn:flashduty:change:7388215969500,deepseek,DeepSeek API 部分中断（DeepSeek API Partially Unavailable）,resolved,none,2026-12-15T11:10:13Z,2026-12-15T11:10:13Z,2026-12-15T11:10:13Z
 urn:flashduty:change:7387201450716,deepseek,DeepSeek 网页 部分中断（DeepSeek Web Partially Unavailable）,resolved,none,2026-12-15T05:39:58Z,2026-12-15T05:39:58Z,2026-12-15T05:39:58Z
 urn:flashduty:change:7369300194456,deepseek,DeepSeek 网页/API 性能下降（DeepSeek Web/API Degraded Performance）,resolved,none,2026-12-11T04:32:34Z,2026-12-11T04:32:34Z,2026-12-11T04:32:34Z

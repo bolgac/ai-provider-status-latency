@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T19:51:45Z",
-  "count": 197,
+  "updated_at": "2026-12-16T21:04:18Z",
+  "count": 193,
   "incidents": [
     {
       "id": "41E5S3mkTGDfkZuJZH5k",
@@ -1731,46 +1731,6 @@
       "started_at": "2026-09-18T11:37:50Z",
       "resolved_at": null,
       "updated_at": "2026-09-18T11:37:50Z"
-    },
-    {
-      "id": "jdm0j510q78b",
-      "provider": "xai",
-      "title": "[Grok Build: Automations] Investigating service degradation — Cloud Agents and Automations",
-      "status": "investigating",
-      "impact": "none",
-      "started_at": "2026-09-17T15:20:00Z",
-      "resolved_at": null,
-      "updated_at": "2026-09-17T15:20:00Z"
-    },
-    {
-      "id": "jdm0j510q78b",
-      "provider": "xai",
-      "title": "[Grok Build: Cloud Agents] Investigating service degradation — Cloud Agents and Automations",
-      "status": "investigating",
-      "impact": "none",
-      "started_at": "2026-09-17T15:20:00Z",
-      "resolved_at": null,
-      "updated_at": "2026-09-17T15:20:00Z"
-    },
-    {
-      "id": "jdm0j510q78b",
-      "provider": "xai",
-      "title": "[Grok Bot] Investigating service degradation — Cloud Agents and Automations",
-      "status": "investigating",
-      "impact": "none",
-      "started_at": "2026-09-17T15:20:00Z",
-      "resolved_at": null,
-      "updated_at": "2026-09-17T15:20:00Z"
-    },
-    {
-      "id": "jdm0j510q78b",
-      "provider": "xai",
-      "title": "[Grok Build: Review Agents] Investigating service degradation — Cloud Agents and Automations",
-      "status": "investigating",
-      "impact": "none",
-      "started_at": "2026-09-17T15:20:00Z",
-      "resolved_at": null,
-      "updated_at": "2026-09-17T15:20:00Z"
     },
     {
       "id": "urn:flashduty:change:7388215969500",
