@@ -1,9 +1,9 @@
 provider,name,status,is_available,latency_ms,incident_count,active_incident_title,degraded_components,checked_at,updated_at
-openai,OpenAI,operational,true,637.87,0,,,2026-12-17T08:08:06Z,2026-12-17T08:08:06Z
-anthropic,Anthropic,operational,true,538.02,0,,,2026-12-17T08:08:06Z,2026-12-17T08:08:06Z
-google,Google Gemini / Vertex AI,operational,true,480.91,0,,,2026-12-17T08:08:06Z,2026-12-17T08:08:06Z
-xai,xAI,degraded_performance,true,596.65,172,[Grok Bot] Some Grok Bot messages not getting a reply,,2026-12-17T08:08:06Z,2026-12-17T08:08:06Z
-mistral,Mistral,operational,true,567.36,0,,,2026-12-17T08:08:06Z,2026-12-17T08:08:06Z
-deepseek,DeepSeek,operational,true,574.58,0,,,2026-12-17T08:08:06Z,2026-12-17T08:08:06Z
-groq,Groq,operational,true,713.08,0,,,2026-12-17T08:08:06Z,2026-12-17T08:08:06Z
-openrouter,OpenRouter,operational,true,884.69,0,,,2026-12-17T08:08:06Z,2026-12-17T08:08:06Z
+openai,OpenAI,operational,true,622.96,0,,,2026-12-17T09:09:37Z,2026-12-17T09:09:37Z
+anthropic,Anthropic,operational,true,780.53,0,,,2026-12-17T09:09:37Z,2026-12-17T09:09:37Z
+google,Google Gemini / Vertex AI,operational,true,1627.67,0,,,2026-12-17T09:09:37Z,2026-12-17T09:09:37Z
+xai,xAI,degraded_performance,true,1479.06,172,[Grok Bot] Some Grok Bot messages not getting a reply,,2026-12-17T09:09:37Z,2026-12-17T09:09:37Z
+mistral,Mistral,operational,true,590.99,0,,,2026-12-17T09:09:37Z,2026-12-17T09:09:37Z
+deepseek,DeepSeek,operational,true,2333.11,0,,,2026-12-17T09:09:37Z,2026-12-17T09:09:37Z
+groq,Groq,operational,true,1203.39,0,,,2026-12-17T09:09:37Z,2026-12-17T09:09:37Z
+openrouter,OpenRouter,operational,true,812.3,0,,,2026-12-17T09:09:37Z,2026-12-17T09:09:37Z
