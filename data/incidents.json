@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T21:21:38Z",
-  "count": 173,
+  "updated_at": "2026-12-17T22:33:14Z",
+  "count": 174,
   "incidents": [
     {
       "id": "41E5S3mkTGDfkZuJZH5k",
@@ -11,6 +11,16 @@
       "started_at": "2026-02-27T12:37:00Z",
       "resolved_at": "2026-02-27T14:35:00Z",
       "updated_at": "2026-03-09T05:25:43Z"
+    },
+    {
+      "id": "ps_38cb27a78a1c1d57",
+      "provider": "xai",
+      "title": "[Grok Bot] Some Grok Bot messages failing or slow",
+      "status": "investigating",
+      "impact": "none",
+      "started_at": "2026-12-17T22:30:09Z",
+      "resolved_at": null,
+      "updated_at": "2026-12-17T22:30:09Z"
     },
     {
       "id": "ps_fa55151fa9a8ac4f",

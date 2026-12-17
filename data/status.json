@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T21:21:38Z",
-  "checked_at": "2026-12-17T21:21:38Z",
+  "updated_at": "2026-12-17T22:33:14Z",
+  "checked_at": "2026-12-17T22:33:14Z",
   "count": 8,
   "providers": [
     {
@@ -8,96 +8,96 @@
       "name": "OpenAI",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 1088.21,
+      "latency_ms": 633.29,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-17T21:21:38Z",
-      "updated_at": "2026-12-17T21:21:38Z"
+      "checked_at": "2026-12-17T22:33:14Z",
+      "updated_at": "2026-12-17T22:33:14Z"
     },
     {
       "provider": "anthropic",
       "name": "Anthropic",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 488.46,
+      "latency_ms": 860.84,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-17T21:21:38Z",
-      "updated_at": "2026-12-17T21:21:38Z"
+      "checked_at": "2026-12-17T22:33:14Z",
+      "updated_at": "2026-12-17T22:33:14Z"
     },
     {
       "provider": "google",
       "name": "Google Gemini / Vertex AI",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 1234.54,
+      "latency_ms": 317.34,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-17T21:21:38Z",
-      "updated_at": "2026-12-17T21:21:38Z"
+      "checked_at": "2026-12-17T22:33:14Z",
+      "updated_at": "2026-12-17T22:33:14Z"
     },
     {
       "provider": "xai",
       "name": "xAI",
       "status": "degraded_performance",
       "is_available": true,
-      "latency_ms": 598.48,
-      "incident_count": 172,
-      "active_incident_title": "[Grok Bot] Bot not loading",
+      "latency_ms": 345.5,
+      "incident_count": 173,
+      "active_incident_title": "[Grok Bot] Some Grok Bot messages failing or slow",
       "degraded_components": [],
-      "checked_at": "2026-12-17T21:21:38Z",
-      "updated_at": "2026-12-17T21:21:38Z"
+      "checked_at": "2026-12-17T22:33:14Z",
+      "updated_at": "2026-12-17T22:33:14Z"
     },
     {
       "provider": "mistral",
       "name": "Mistral",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 1148.49,
+      "latency_ms": 329.36,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-17T21:21:38Z",
-      "updated_at": "2026-12-17T21:21:38Z"
+      "checked_at": "2026-12-17T22:33:14Z",
+      "updated_at": "2026-12-17T22:33:14Z"
     },
     {
       "provider": "deepseek",
       "name": "DeepSeek",
       "status": "unknown",
       "is_available": true,
-      "latency_ms": 993.85,
+      "latency_ms": 987.25,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-17T21:21:38Z",
-      "updated_at": "2026-12-17T21:21:38Z"
+      "checked_at": "2026-12-17T22:33:14Z",
+      "updated_at": "2026-12-17T22:33:14Z"
     },
     {
       "provider": "groq",
       "name": "Groq",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 1361.21,
+      "latency_ms": 1427.13,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-17T21:21:38Z",
-      "updated_at": "2026-12-17T21:21:38Z"
+      "checked_at": "2026-12-17T22:33:14Z",
+      "updated_at": "2026-12-17T22:33:14Z"
     },
     {
       "provider": "openrouter",
       "name": "OpenRouter",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 2247.25,
+      "latency_ms": 4506.5,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-17T21:21:38Z",
-      "updated_at": "2026-12-17T21:21:38Z"
+      "checked_at": "2026-12-17T22:33:14Z",
+      "updated_at": "2026-12-17T22:33:14Z"
     }
   ]
 }
