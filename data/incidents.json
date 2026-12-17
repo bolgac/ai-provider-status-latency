@@ -1,7 +1,17 @@
 {
-  "updated_at": "2026-12-17T16:56:14Z",
-  "count": 193,
+  "updated_at": "2026-12-17T18:00:54Z",
+  "count": 194,
   "incidents": [
+    {
+      "id": "01MA2FKGW2GF5JCKBP5WPB5PNC",
+      "provider": "openai",
+      "title": "Elevated errors with ChatGPT conversations",
+      "status": "monitoring",
+      "impact": "minor",
+      "started_at": "2026-12-17T17:08:10Z",
+      "resolved_at": null,
+      "updated_at": "2026-12-17T17:08:10Z"
+    },
     {
       "id": "41E5S3mkTGDfkZuJZH5k",
       "provider": "google",

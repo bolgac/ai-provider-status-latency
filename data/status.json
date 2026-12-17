@@ -1,103 +1,105 @@
 {
-  "updated_at": "2026-12-17T16:56:14Z",
-  "checked_at": "2026-12-17T16:56:14Z",
+  "updated_at": "2026-12-17T18:00:54Z",
+  "checked_at": "2026-12-17T18:00:54Z",
   "count": 8,
   "providers": [
     {
       "provider": "openai",
       "name": "OpenAI",
-      "status": "operational",
+      "status": "degraded_performance",
       "is_available": true,
-      "latency_ms": 1209.84,
-      "incident_count": 0,
-      "active_incident_title": null,
-      "degraded_components": [],
-      "checked_at": "2026-12-17T16:56:14Z",
-      "updated_at": "2026-12-17T16:56:14Z"
+      "latency_ms": 627.04,
+      "incident_count": 1,
+      "active_incident_title": "Elevated errors with ChatGPT conversations",
+      "degraded_components": [
+        "Conversations"
+      ],
+      "checked_at": "2026-12-17T18:00:54Z",
+      "updated_at": "2026-12-17T18:00:54Z"
     },
     {
       "provider": "anthropic",
       "name": "Anthropic",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 521.92,
+      "latency_ms": 495.43,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-17T16:56:14Z",
-      "updated_at": "2026-12-17T16:56:14Z"
+      "checked_at": "2026-12-17T18:00:54Z",
+      "updated_at": "2026-12-17T18:00:54Z"
     },
     {
       "provider": "google",
       "name": "Google Gemini / Vertex AI",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 538.3,
+      "latency_ms": 979.85,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-17T16:56:14Z",
-      "updated_at": "2026-12-17T16:56:14Z"
+      "checked_at": "2026-12-17T18:00:54Z",
+      "updated_at": "2026-12-17T18:00:54Z"
     },
     {
       "provider": "xai",
       "name": "xAI",
       "status": "degraded_performance",
       "is_available": true,
-      "latency_ms": 1012.08,
+      "latency_ms": 1647.06,
       "incident_count": 172,
       "active_incident_title": "[Grok Bot] Bot not loading",
       "degraded_components": [],
-      "checked_at": "2026-12-17T16:56:14Z",
-      "updated_at": "2026-12-17T16:56:14Z"
+      "checked_at": "2026-12-17T18:00:54Z",
+      "updated_at": "2026-12-17T18:00:54Z"
     },
     {
       "provider": "mistral",
       "name": "Mistral",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 505.17,
+      "latency_ms": 646.76,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-17T16:56:14Z",
-      "updated_at": "2026-12-17T16:56:14Z"
+      "checked_at": "2026-12-17T18:00:54Z",
+      "updated_at": "2026-12-17T18:00:54Z"
     },
     {
       "provider": "deepseek",
       "name": "DeepSeek",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 2234.58,
+      "latency_ms": 423.77,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-17T16:56:14Z",
-      "updated_at": "2026-12-17T16:56:14Z"
+      "checked_at": "2026-12-17T18:00:54Z",
+      "updated_at": "2026-12-17T18:00:54Z"
     },
     {
       "provider": "groq",
       "name": "Groq",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 1568.59,
+      "latency_ms": 1324.26,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-17T16:56:14Z",
-      "updated_at": "2026-12-17T16:56:14Z"
+      "checked_at": "2026-12-17T18:00:54Z",
+      "updated_at": "2026-12-17T18:00:54Z"
     },
     {
       "provider": "openrouter",
       "name": "OpenRouter",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 1299.53,
+      "latency_ms": 1615.68,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-17T16:56:14Z",
-      "updated_at": "2026-12-17T16:56:14Z"
+      "checked_at": "2026-12-17T18:00:54Z",
+      "updated_at": "2026-12-17T18:00:54Z"
     }
   ]
 }
