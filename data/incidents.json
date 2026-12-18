@@ -1,17 +1,7 @@
 {
-  "updated_at": "2026-12-18T18:06:42Z",
-  "count": 195,
+  "updated_at": "2026-12-18T19:12:07Z",
+  "count": 194,
   "incidents": [
-    {
-      "id": "01MA4ZBEKATQ731FN6HPE08YQ9",
-      "provider": "openai",
-      "title": "Elevated errors across ChatGPT plans (Plus, Pro, Buiness, Team)",
-      "status": "investigating",
-      "impact": "minor",
-      "started_at": "2026-12-18T16:21:52Z",
-      "resolved_at": null,
-      "updated_at": "2026-12-18T16:21:52Z"
-    },
     {
       "id": "41E5S3mkTGDfkZuJZH5k",
       "provider": "google",
