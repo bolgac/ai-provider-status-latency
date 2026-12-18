@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T03:18:08Z",
-  "checked_at": "2026-12-18T03:18:08Z",
+  "updated_at": "2026-12-18T04:31:26Z",
+  "checked_at": "2026-12-18T04:31:26Z",
   "count": 8,
   "providers": [
     {
@@ -8,96 +8,96 @@
       "name": "OpenAI",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 7257.26,
-      "incident_count": 2,
-      "active_incident_title": "Elevated errors with ChatGPT Work conversations",
+      "latency_ms": 869.28,
+      "incident_count": 1,
+      "active_incident_title": "Issue creating new support requests",
       "degraded_components": [],
-      "checked_at": "2026-12-18T03:18:08Z",
-      "updated_at": "2026-12-18T03:18:08Z"
+      "checked_at": "2026-12-18T04:31:26Z",
+      "updated_at": "2026-12-18T04:31:26Z"
     },
     {
       "provider": "anthropic",
       "name": "Anthropic",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 520.64,
+      "latency_ms": 520.52,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-18T03:18:08Z",
-      "updated_at": "2026-12-18T03:18:08Z"
+      "checked_at": "2026-12-18T04:31:26Z",
+      "updated_at": "2026-12-18T04:31:26Z"
     },
     {
       "provider": "google",
       "name": "Google Gemini / Vertex AI",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 561.57,
+      "latency_ms": 1869.83,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-18T03:18:08Z",
-      "updated_at": "2026-12-18T03:18:08Z"
+      "checked_at": "2026-12-18T04:31:26Z",
+      "updated_at": "2026-12-18T04:31:26Z"
     },
     {
       "provider": "xai",
       "name": "xAI",
       "status": "degraded_performance",
       "is_available": true,
-      "latency_ms": 1030.63,
-      "incident_count": 171,
-      "active_incident_title": "[Grok Bot] Some Grok Bot messages failing or slow",
+      "latency_ms": 1293.12,
+      "incident_count": 172,
+      "active_incident_title": "[Grok API: Chat (Global, api.x.ai)] Grok API Key issue",
       "degraded_components": [],
-      "checked_at": "2026-12-18T03:18:08Z",
-      "updated_at": "2026-12-18T03:18:08Z"
+      "checked_at": "2026-12-18T04:31:26Z",
+      "updated_at": "2026-12-18T04:31:26Z"
     },
     {
       "provider": "mistral",
       "name": "Mistral",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 820.16,
+      "latency_ms": 2511.31,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-18T03:18:08Z",
-      "updated_at": "2026-12-18T03:18:08Z"
+      "checked_at": "2026-12-18T04:31:26Z",
+      "updated_at": "2026-12-18T04:31:26Z"
     },
     {
       "provider": "deepseek",
       "name": "DeepSeek",
-      "status": "operational",
+      "status": "unknown",
       "is_available": true,
-      "latency_ms": 2525.19,
+      "latency_ms": 957.08,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-18T03:18:08Z",
-      "updated_at": "2026-12-18T03:18:08Z"
+      "checked_at": "2026-12-18T04:31:26Z",
+      "updated_at": "2026-12-18T04:31:26Z"
     },
     {
       "provider": "groq",
       "name": "Groq",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 1492.4,
+      "latency_ms": 2083.5,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-18T03:18:08Z",
-      "updated_at": "2026-12-18T03:18:08Z"
+      "checked_at": "2026-12-18T04:31:26Z",
+      "updated_at": "2026-12-18T04:31:26Z"
     },
     {
       "provider": "openrouter",
       "name": "OpenRouter",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 1108.37,
+      "latency_ms": 1497.65,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-18T03:18:08Z",
-      "updated_at": "2026-12-18T03:18:08Z"
+      "checked_at": "2026-12-18T04:31:26Z",
+      "updated_at": "2026-12-18T04:31:26Z"
     }
   ]
 }
