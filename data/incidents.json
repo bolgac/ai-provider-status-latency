@@ -1,7 +1,27 @@
 {
-  "updated_at": "2026-12-18T19:12:07Z",
-  "count": 194,
+  "updated_at": "2026-12-18T20:20:02Z",
+  "count": 196,
   "incidents": [
+    {
+      "id": "01MA4ZBEKATQ731FN6HPE08YQ9",
+      "provider": "openai",
+      "title": "Elevated errors across ChatGPT plans (Plus, Pro, Business, Team)",
+      "status": "investigating",
+      "impact": "minor",
+      "started_at": "2026-12-18T16:21:52Z",
+      "resolved_at": null,
+      "updated_at": "2026-12-18T20:19:01Z"
+    },
+    {
+      "id": "01MA5BNV2RZZF6BR4WXDGV5ECD",
+      "provider": "openai",
+      "title": "Issues with Codex reviews, ChatGPT Automations, and API webhooks",
+      "status": "investigating",
+      "impact": "minor",
+      "started_at": "2026-12-18T19:57:15Z",
+      "resolved_at": null,
+      "updated_at": "2026-12-18T20:09:31Z"
+    },
     {
       "id": "41E5S3mkTGDfkZuJZH5k",
       "provider": "google",
