@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-18T00:49:44Z",
+  "updated_at": "2026-12-18T02:10:32Z",
   "count": 173,
   "incidents": [
     {
       "id": "01MA37A2APHTRAC9CNQQN6MNJP",
       "provider": "openai",
       "title": "Issue creating new support requests",
-      "status": "identified",
+      "status": "monitoring",
       "impact": "none",
       "started_at": "2026-12-18T00:02:26Z",
       "resolved_at": null,
-      "updated_at": "2026-12-18T00:31:50Z"
+      "updated_at": "2026-12-18T01:12:11Z"
     },
     {
       "id": "41E5S3mkTGDfkZuJZH5k",

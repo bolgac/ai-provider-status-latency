@@ -1,5 +1,5 @@
 id,provider,title,status,impact,started_at,resolved_at,updated_at
-01MA37A2APHTRAC9CNQQN6MNJP,openai,Issue creating new support requests,identified,none,2026-12-18T00:02:26Z,,2026-12-18T00:31:50Z
+01MA37A2APHTRAC9CNQQN6MNJP,openai,Issue creating new support requests,monitoring,none,2026-12-18T00:02:26Z,,2026-12-18T01:12:11Z
 41E5S3mkTGDfkZuJZH5k,google,Vertex AI Gemini API customers experienced increased error rates when accessing the global endpoint.,resolved,none,2026-02-27T12:37:00Z,2026-02-27T14:35:00Z,2026-03-09T05:25:43Z
 ps_38cb27a78a1c1d57,xai,[Grok Bot] Some Grok Bot messages failing or slow,investigating,none,2026-12-17T22:30:09Z,,2026-12-17T22:30:09Z
 ps_fa55151fa9a8ac4f,xai,[Grok Bot] Bot not loading,investigating,none,2026-12-17T16:21:00Z,,2026-12-17T16:21:00Z
