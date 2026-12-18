@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T04:31:26Z",
-  "checked_at": "2026-12-18T04:31:26Z",
+  "updated_at": "2026-12-18T05:51:37Z",
+  "checked_at": "2026-12-18T05:51:37Z",
   "count": 8,
   "providers": [
     {
@@ -8,96 +8,96 @@
       "name": "OpenAI",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 869.28,
+      "latency_ms": 890.45,
       "incident_count": 1,
       "active_incident_title": "Issue creating new support requests",
       "degraded_components": [],
-      "checked_at": "2026-12-18T04:31:26Z",
-      "updated_at": "2026-12-18T04:31:26Z"
+      "checked_at": "2026-12-18T05:51:37Z",
+      "updated_at": "2026-12-18T05:51:37Z"
     },
     {
       "provider": "anthropic",
       "name": "Anthropic",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 520.52,
+      "latency_ms": 502.28,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-18T04:31:26Z",
-      "updated_at": "2026-12-18T04:31:26Z"
+      "checked_at": "2026-12-18T05:51:37Z",
+      "updated_at": "2026-12-18T05:51:37Z"
     },
     {
       "provider": "google",
       "name": "Google Gemini / Vertex AI",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 1869.83,
+      "latency_ms": 476.57,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-18T04:31:26Z",
-      "updated_at": "2026-12-18T04:31:26Z"
+      "checked_at": "2026-12-18T05:51:37Z",
+      "updated_at": "2026-12-18T05:51:37Z"
     },
     {
       "provider": "xai",
       "name": "xAI",
       "status": "degraded_performance",
       "is_available": true,
-      "latency_ms": 1293.12,
+      "latency_ms": 582.57,
       "incident_count": 172,
       "active_incident_title": "[Grok API: Chat (Global, api.x.ai)] Grok API Key issue",
       "degraded_components": [],
-      "checked_at": "2026-12-18T04:31:26Z",
-      "updated_at": "2026-12-18T04:31:26Z"
+      "checked_at": "2026-12-18T05:51:37Z",
+      "updated_at": "2026-12-18T05:51:37Z"
     },
     {
       "provider": "mistral",
       "name": "Mistral",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 2511.31,
+      "latency_ms": 271.01,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-18T04:31:26Z",
-      "updated_at": "2026-12-18T04:31:26Z"
+      "checked_at": "2026-12-18T05:51:37Z",
+      "updated_at": "2026-12-18T05:51:37Z"
     },
     {
       "provider": "deepseek",
       "name": "DeepSeek",
-      "status": "unknown",
+      "status": "operational",
       "is_available": true,
-      "latency_ms": 957.08,
+      "latency_ms": 1670.42,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-18T04:31:26Z",
-      "updated_at": "2026-12-18T04:31:26Z"
+      "checked_at": "2026-12-18T05:51:37Z",
+      "updated_at": "2026-12-18T05:51:37Z"
     },
     {
       "provider": "groq",
       "name": "Groq",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 2083.5,
+      "latency_ms": 782.59,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-18T04:31:26Z",
-      "updated_at": "2026-12-18T04:31:26Z"
+      "checked_at": "2026-12-18T05:51:37Z",
+      "updated_at": "2026-12-18T05:51:37Z"
     },
     {
       "provider": "openrouter",
       "name": "OpenRouter",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 1497.65,
+      "latency_ms": 1331.01,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-18T04:31:26Z",
-      "updated_at": "2026-12-18T04:31:26Z"
+      "checked_at": "2026-12-18T05:51:37Z",
+      "updated_at": "2026-12-18T05:51:37Z"
     }
   ]
 }
