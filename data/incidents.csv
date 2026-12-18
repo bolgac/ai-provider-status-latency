@@ -173,6 +173,7 @@ INC578e0bc8,xai,"[Grok: grok.com] Outages across API, Grok.com, and Grok Build",
 9lzqc8vy6jjj,xai,[Grok Build: Terminal UI] Investigating service degradation,investigating,none,2026-09-21T06:39:00Z,,2026-09-21T06:39:00Z
 9lzqc8vy6jjj,xai,[Grok Build: Desktop] Investigating service degradation,investigating,none,2026-09-21T06:39:00Z,,2026-09-21T06:39:00Z
 9lzqc8vy6jjj,xai,[Grok Build: iOS] Investigating service degradation,investigating,none,2026-09-21T06:39:00Z,,2026-09-21T06:39:00Z
+urn:flashduty:change:7400602416652,deepseek,DeepSeek API 性能下降（DeepSeek API Degraded Performance）,resolved,none,2026-12-18T06:22:15Z,2026-12-18T06:22:15Z,2026-12-18T06:22:15Z
 urn:flashduty:change:7388215969500,deepseek,DeepSeek API 部分中断（DeepSeek API Partially Unavailable）,resolved,none,2026-12-15T11:10:13Z,2026-12-15T11:10:13Z,2026-12-15T11:10:13Z
 urn:flashduty:change:7387201450716,deepseek,DeepSeek 网页 部分中断（DeepSeek Web Partially Unavailable）,resolved,none,2026-12-15T05:39:58Z,2026-12-15T05:39:58Z,2026-12-15T05:39:58Z
 urn:flashduty:change:7369300194456,deepseek,DeepSeek 网页/API 性能下降（DeepSeek Web/API Degraded Performance）,resolved,none,2026-12-11T04:32:34Z,2026-12-11T04:32:34Z,2026-12-11T04:32:34Z

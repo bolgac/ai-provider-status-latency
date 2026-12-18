@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T05:51:37Z",
-  "count": 194,
+  "updated_at": "2026-12-18T07:01:23Z",
+  "count": 195,
   "incidents": [
     {
       "id": "01MA37A2APHTRAC9CNQQN6MNJP",
@@ -1741,6 +1741,16 @@
       "started_at": "2026-09-21T06:39:00Z",
       "resolved_at": null,
       "updated_at": "2026-09-21T06:39:00Z"
+    },
+    {
+      "id": "urn:flashduty:change:7400602416652",
+      "provider": "deepseek",
+      "title": "DeepSeek API 性能下降（DeepSeek API Degraded Performance）",
+      "status": "resolved",
+      "impact": "none",
+      "started_at": "2026-12-18T06:22:15Z",
+      "resolved_at": "2026-12-18T06:22:15Z",
+      "updated_at": "2026-12-18T06:22:15Z"
     },
     {
       "id": "urn:flashduty:change:7388215969500",
