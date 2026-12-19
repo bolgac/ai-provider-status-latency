@@ -1,5 +1,5 @@
 id,provider,title,status,impact,started_at,resolved_at,updated_at
-km1ylh66ddcx,anthropic,Some users unable to sign in with Apple on the Claude iOS app,investigating,minor,2026-12-19T17:55:43Z,,2026-12-19T17:55:43Z
+km1ylh66ddcx,anthropic,Some users unable to sign in with Apple on the Claude iOS app,investigating,minor,2026-12-19T17:55:43Z,,2026-12-19T19:56:07Z
 41E5S3mkTGDfkZuJZH5k,google,Vertex AI Gemini API customers experienced increased error rates when accessing the global endpoint.,resolved,none,2026-02-27T12:37:00Z,2026-02-27T14:35:00Z,2026-03-09T05:25:43Z
 ps_5f8da7c943965e3e,xai,"[Grok API: Chat (Global, api.x.ai)] Grok API Key issue",investigating,none,2026-12-18T04:00:40Z,,2026-12-18T04:00:40Z
 ps_38cb27a78a1c1d57,xai,[Grok Bot] Some Grok Bot messages failing or slow,investigating,none,2026-12-17T22:30:09Z,,2026-12-17T22:30:09Z

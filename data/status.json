@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T19:56:17Z",
-  "checked_at": "2026-12-19T19:56:17Z",
+  "updated_at": "2026-12-19T21:00:35Z",
+  "checked_at": "2026-12-19T21:00:35Z",
   "count": 8,
   "providers": [
     {
@@ -8,98 +8,98 @@
       "name": "OpenAI",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 397.48,
+      "latency_ms": 741.42,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-19T19:56:17Z",
-      "updated_at": "2026-12-19T19:56:17Z"
+      "checked_at": "2026-12-19T21:00:35Z",
+      "updated_at": "2026-12-19T21:00:35Z"
     },
     {
       "provider": "anthropic",
       "name": "Anthropic",
       "status": "degraded_performance",
       "is_available": true,
-      "latency_ms": 579.47,
+      "latency_ms": 519.71,
       "incident_count": 1,
       "active_incident_title": "Some users unable to sign in with Apple on the Claude iOS app",
       "degraded_components": [
         "claude.ai"
       ],
-      "checked_at": "2026-12-19T19:56:17Z",
-      "updated_at": "2026-12-19T19:56:17Z"
+      "checked_at": "2026-12-19T21:00:35Z",
+      "updated_at": "2026-12-19T21:00:35Z"
     },
     {
       "provider": "google",
       "name": "Google Gemini / Vertex AI",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 476.71,
+      "latency_ms": 496.0,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-19T19:56:17Z",
-      "updated_at": "2026-12-19T19:56:17Z"
+      "checked_at": "2026-12-19T21:00:35Z",
+      "updated_at": "2026-12-19T21:00:35Z"
     },
     {
       "provider": "xai",
       "name": "xAI",
       "status": "degraded_performance",
       "is_available": true,
-      "latency_ms": 659.04,
+      "latency_ms": 685.03,
       "incident_count": 172,
       "active_incident_title": "[Grok API: Chat (Global, api.x.ai)] Grok API Key issue",
       "degraded_components": [],
-      "checked_at": "2026-12-19T19:56:17Z",
-      "updated_at": "2026-12-19T19:56:17Z"
+      "checked_at": "2026-12-19T21:00:35Z",
+      "updated_at": "2026-12-19T21:00:35Z"
     },
     {
       "provider": "mistral",
       "name": "Mistral",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 693.16,
+      "latency_ms": 626.96,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-19T19:56:17Z",
-      "updated_at": "2026-12-19T19:56:17Z"
+      "checked_at": "2026-12-19T21:00:35Z",
+      "updated_at": "2026-12-19T21:00:35Z"
     },
     {
       "provider": "deepseek",
       "name": "DeepSeek",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 598.18,
+      "latency_ms": 620.24,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-19T19:56:17Z",
-      "updated_at": "2026-12-19T19:56:17Z"
+      "checked_at": "2026-12-19T21:00:35Z",
+      "updated_at": "2026-12-19T21:00:35Z"
     },
     {
       "provider": "groq",
       "name": "Groq",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 837.89,
+      "latency_ms": 756.64,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-19T19:56:17Z",
-      "updated_at": "2026-12-19T19:56:17Z"
+      "checked_at": "2026-12-19T21:00:35Z",
+      "updated_at": "2026-12-19T21:00:35Z"
     },
     {
       "provider": "openrouter",
       "name": "OpenRouter",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 1239.99,
+      "latency_ms": 1496.81,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-19T19:56:17Z",
-      "updated_at": "2026-12-19T19:56:17Z"
+      "checked_at": "2026-12-19T21:00:35Z",
+      "updated_at": "2026-12-19T21:00:35Z"
     }
   ]
 }
