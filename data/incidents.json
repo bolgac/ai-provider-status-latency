@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T06:42:03Z",
-  "count": 194,
+  "updated_at": "2026-12-20T07:44:59Z",
+  "count": 189,
   "incidents": [
     {
       "id": "km1ylh66ddcx",
@@ -1691,56 +1691,6 @@
       "started_at": "2026-09-22T01:02:42Z",
       "resolved_at": null,
       "updated_at": "2026-09-22T01:02:42Z"
-    },
-    {
-      "id": "9lzqc8vy6jjj",
-      "provider": "xai",
-      "title": "[Grok Build: Automations] Investigating service degradation",
-      "status": "investigating",
-      "impact": "none",
-      "started_at": "2026-09-21T06:39:00Z",
-      "resolved_at": null,
-      "updated_at": "2026-09-21T06:39:00Z"
-    },
-    {
-      "id": "9lzqc8vy6jjj",
-      "provider": "xai",
-      "title": "[Grok Build: Cloud Agents] Investigating service degradation",
-      "status": "investigating",
-      "impact": "none",
-      "started_at": "2026-09-21T06:39:00Z",
-      "resolved_at": null,
-      "updated_at": "2026-09-21T06:39:00Z"
-    },
-    {
-      "id": "9lzqc8vy6jjj",
-      "provider": "xai",
-      "title": "[Grok Build: Terminal UI] Investigating service degradation",
-      "status": "investigating",
-      "impact": "none",
-      "started_at": "2026-09-21T06:39:00Z",
-      "resolved_at": null,
-      "updated_at": "2026-09-21T06:39:00Z"
-    },
-    {
-      "id": "9lzqc8vy6jjj",
-      "provider": "xai",
-      "title": "[Grok Build: Desktop] Investigating service degradation",
-      "status": "investigating",
-      "impact": "none",
-      "started_at": "2026-09-21T06:39:00Z",
-      "resolved_at": null,
-      "updated_at": "2026-09-21T06:39:00Z"
-    },
-    {
-      "id": "9lzqc8vy6jjj",
-      "provider": "xai",
-      "title": "[Grok Build: iOS] Investigating service degradation",
-      "status": "investigating",
-      "impact": "none",
-      "started_at": "2026-09-21T06:39:00Z",
-      "resolved_at": null,
-      "updated_at": "2026-09-21T06:39:00Z"
     },
     {
       "id": "urn:flashduty:change:7400602416652",
