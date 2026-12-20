@@ -1,9 +1,9 @@
 provider,name,status,is_available,latency_ms,incident_count,active_incident_title,degraded_components,checked_at,updated_at
-openai,OpenAI,operational,true,772.14,0,,,2026-12-20T16:27:33Z,2026-12-20T16:27:33Z
-anthropic,Anthropic,degraded_performance,true,501.57,1,Some users unable to sign in with Apple on the Claude iOS app,claude.ai,2026-12-20T16:27:33Z,2026-12-20T16:27:33Z
-google,Google Gemini / Vertex AI,operational,true,450.14,0,,,2026-12-20T16:27:33Z,2026-12-20T16:27:33Z
-xai,xAI,degraded_performance,true,635.8,167,"[Grok API: Chat (Global, api.x.ai)] Grok API Key issue",,2026-12-20T16:27:33Z,2026-12-20T16:27:33Z
-mistral,Mistral,operational,true,549.76,0,,,2026-12-20T16:27:33Z,2026-12-20T16:27:33Z
-deepseek,DeepSeek,operational,true,561.65,0,,,2026-12-20T16:27:33Z,2026-12-20T16:27:33Z
-groq,Groq,operational,true,728.77,0,,,2026-12-20T16:27:33Z,2026-12-20T16:27:33Z
-openrouter,OpenRouter,operational,true,1001.57,0,,,2026-12-20T16:27:33Z,2026-12-20T16:27:33Z
+openai,OpenAI,operational,true,664.46,0,,,2026-12-20T17:32:28Z,2026-12-20T17:32:28Z
+anthropic,Anthropic,degraded_performance,true,496.75,1,Some users unable to sign in with Apple on the Claude iOS app,claude.ai,2026-12-20T17:32:28Z,2026-12-20T17:32:28Z
+google,Google Gemini / Vertex AI,operational,true,455.16,0,,,2026-12-20T17:32:28Z,2026-12-20T17:32:28Z
+xai,xAI,degraded_performance,true,571.22,167,"[Grok API: Chat (Global, api.x.ai)] Grok API Key issue",,2026-12-20T17:32:28Z,2026-12-20T17:32:28Z
+mistral,Mistral,operational,true,619.92,0,,,2026-12-20T17:32:28Z,2026-12-20T17:32:28Z
+deepseek,DeepSeek,operational,true,579.18,0,,,2026-12-20T17:32:28Z,2026-12-20T17:32:28Z
+groq,Groq,operational,true,719.19,0,,,2026-12-20T17:32:28Z,2026-12-20T17:32:28Z
+openrouter,OpenRouter,operational,true,2037.98,0,,,2026-12-20T17:32:28Z,2026-12-20T17:32:28Z
