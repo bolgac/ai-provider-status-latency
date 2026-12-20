@@ -1,7 +1,17 @@
 {
-  "updated_at": "2026-12-20T00:12:57Z",
-  "count": 194,
+  "updated_at": "2026-12-20T01:21:05Z",
+  "count": 195,
   "incidents": [
+    {
+      "id": "01MA8FJX2WRMQ34T4AB3ATABZZ",
+      "provider": "openai",
+      "title": "Elevated errors and latency across several APIs",
+      "status": "monitoring",
+      "impact": "major",
+      "started_at": "2026-12-20T01:03:17Z",
+      "resolved_at": null,
+      "updated_at": "2026-12-20T01:18:34Z"
+    },
     {
       "id": "km1ylh66ddcx",
       "provider": "anthropic",
