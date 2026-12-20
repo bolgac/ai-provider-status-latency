@@ -1,7 +1,27 @@
 {
-  "updated_at": "2026-12-20T03:43:29Z",
-  "count": 192,
+  "updated_at": "2026-12-20T05:24:20Z",
+  "count": 194,
   "incidents": [
+    {
+      "id": "km1ylh66ddcx",
+      "provider": "anthropic",
+      "title": "Some users unable to sign in with Apple on the Claude iOS app",
+      "status": "investigating",
+      "impact": "minor",
+      "started_at": "2026-12-19T17:55:43Z",
+      "resolved_at": null,
+      "updated_at": "2026-12-20T04:11:30Z"
+    },
+    {
+      "id": "41E5S3mkTGDfkZuJZH5k",
+      "provider": "google",
+      "title": "Vertex AI Gemini API customers experienced increased error rates when accessing the global endpoint.",
+      "status": "resolved",
+      "impact": "none",
+      "started_at": "2026-02-27T12:37:00Z",
+      "resolved_at": "2026-02-27T14:35:00Z",
+      "updated_at": "2026-03-09T05:25:43Z"
+    },
     {
       "id": "ps_5f8da7c943965e3e",
       "provider": "xai",
