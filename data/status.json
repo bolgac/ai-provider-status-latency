@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T12:45:14Z",
-  "checked_at": "2026-12-21T12:45:14Z",
+  "updated_at": "2026-12-21T13:45:30Z",
+  "checked_at": "2026-12-21T13:45:30Z",
   "count": 8,
   "providers": [
     {
@@ -8,98 +8,98 @@
       "name": "OpenAI",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 708.47,
+      "latency_ms": 857.04,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-21T12:45:14Z",
-      "updated_at": "2026-12-21T12:45:14Z"
+      "checked_at": "2026-12-21T13:45:30Z",
+      "updated_at": "2026-12-21T13:45:30Z"
     },
     {
       "provider": "anthropic",
       "name": "Anthropic",
       "status": "degraded_performance",
       "is_available": true,
-      "latency_ms": 473.87,
+      "latency_ms": 496.78,
       "incident_count": 1,
       "active_incident_title": "Some users unable to sign in with Apple on the Claude iOS app",
       "degraded_components": [
         "claude.ai"
       ],
-      "checked_at": "2026-12-21T12:45:14Z",
-      "updated_at": "2026-12-21T12:45:14Z"
+      "checked_at": "2026-12-21T13:45:30Z",
+      "updated_at": "2026-12-21T13:45:30Z"
     },
     {
       "provider": "google",
       "name": "Google Gemini / Vertex AI",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 428.77,
+      "latency_ms": 671.62,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-21T12:45:14Z",
-      "updated_at": "2026-12-21T12:45:14Z"
+      "checked_at": "2026-12-21T13:45:30Z",
+      "updated_at": "2026-12-21T13:45:30Z"
     },
     {
       "provider": "xai",
       "name": "xAI",
       "status": "degraded_performance",
       "is_available": true,
-      "latency_ms": 569.23,
+      "latency_ms": 1399.82,
       "incident_count": 162,
       "active_incident_title": "[Grok API: Chat] Degraded performance on Grok 4.7 Coding",
       "degraded_components": [],
-      "checked_at": "2026-12-21T12:45:14Z",
-      "updated_at": "2026-12-21T12:45:14Z"
+      "checked_at": "2026-12-21T13:45:30Z",
+      "updated_at": "2026-12-21T13:45:30Z"
     },
     {
       "provider": "mistral",
       "name": "Mistral",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 576.89,
+      "latency_ms": 1227.66,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-21T12:45:14Z",
-      "updated_at": "2026-12-21T12:45:14Z"
+      "checked_at": "2026-12-21T13:45:30Z",
+      "updated_at": "2026-12-21T13:45:30Z"
     },
     {
       "provider": "deepseek",
       "name": "DeepSeek",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 747.81,
+      "latency_ms": 693.37,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-21T12:45:14Z",
-      "updated_at": "2026-12-21T12:45:14Z"
+      "checked_at": "2026-12-21T13:45:30Z",
+      "updated_at": "2026-12-21T13:45:30Z"
     },
     {
       "provider": "groq",
       "name": "Groq",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 513.29,
+      "latency_ms": 2977.12,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-21T12:45:14Z",
-      "updated_at": "2026-12-21T12:45:14Z"
+      "checked_at": "2026-12-21T13:45:30Z",
+      "updated_at": "2026-12-21T13:45:30Z"
     },
     {
       "provider": "openrouter",
       "name": "OpenRouter",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 865.22,
+      "latency_ms": 1022.78,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-21T12:45:14Z",
-      "updated_at": "2026-12-21T12:45:14Z"
+      "checked_at": "2026-12-21T13:45:30Z",
+      "updated_at": "2026-12-21T13:45:30Z"
     }
   ]
 }
