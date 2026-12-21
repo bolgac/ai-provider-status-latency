@@ -1,17 +1,7 @@
 {
-  "updated_at": "2026-12-21T15:58:24Z",
-  "count": 182,
+  "updated_at": "2026-12-21T17:07:12Z",
+  "count": 181,
   "incidents": [
-    {
-      "id": "km1ylh66ddcx",
-      "provider": "anthropic",
-      "title": "Some users unable to sign in with Apple on the Claude iOS app",
-      "status": "investigating",
-      "impact": "minor",
-      "started_at": "2026-12-19T17:55:43Z",
-      "resolved_at": null,
-      "updated_at": "2026-12-20T04:11:30Z"
-    },
     {
       "id": "41E5S3mkTGDfkZuJZH5k",
       "provider": "google",
