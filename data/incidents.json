@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T17:28:18Z",
-  "count": 181,
+  "updated_at": "2026-12-22T18:34:26Z",
+  "count": 180,
   "incidents": [
     {
       "id": "41E5S3mkTGDfkZuJZH5k",
@@ -1611,16 +1611,6 @@
       "started_at": "2026-09-23T17:14:16Z",
       "resolved_at": null,
       "updated_at": "2026-09-23T17:14:16Z"
-    },
-    {
-      "id": "99b360a5-ef77-443e-87cf-8fa240fcda5e",
-      "provider": "mistral",
-      "title": "API Service Degradation",
-      "status": "investigating",
-      "impact": "major",
-      "started_at": "2026-12-22T15:04:04Z",
-      "resolved_at": null,
-      "updated_at": "2026-12-22T16:20:19Z"
     },
     {
       "id": "urn:flashduty:change:7400602416652",

@@ -160,7 +160,6 @@ wkjw4b51h1yq,xai,[Grok Build: Terminal UI] Investigating service degradation - G
 wkjw4b51h1yq,xai,[Grok Build: Desktop] Investigating service degradation - Grok 4.7,investigating,none,2026-09-23T20:28:02Z,,2026-09-23T20:28:02Z
 wkjw4b51h1yq,xai,[Grok Build: iOS] Investigating service degradation - Grok 4.7,investigating,none,2026-09-23T20:28:02Z,,2026-09-23T20:28:02Z
 lh1fpdkb4kcp,xai,[Grok Build: Cloud Agents] Investigating — Cloud Agent Dockerfile Builds,investigating,none,2026-09-23T17:14:16Z,,2026-09-23T17:14:16Z
-99b360a5-ef77-443e-87cf-8fa240fcda5e,mistral,API Service Degradation,investigating,major,2026-12-22T15:04:04Z,,2026-12-22T16:20:19Z
 urn:flashduty:change:7400602416652,deepseek,DeepSeek API 性能下降（DeepSeek API Degraded Performance）,resolved,none,2026-12-18T06:22:15Z,2026-12-18T06:22:15Z,2026-12-18T06:22:15Z
 urn:flashduty:change:7388215969500,deepseek,DeepSeek API 部分中断（DeepSeek API Partially Unavailable）,resolved,none,2026-12-15T11:10:13Z,2026-12-15T11:10:13Z,2026-12-15T11:10:13Z
 urn:flashduty:change:7387201450716,deepseek,DeepSeek 网页 部分中断（DeepSeek Web Partially Unavailable）,resolved,none,2026-12-15T05:39:58Z,2026-12-15T05:39:58Z,2026-12-15T05:39:58Z
