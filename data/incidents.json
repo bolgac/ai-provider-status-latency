@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T19:39:34Z",
-  "count": 179,
+  "updated_at": "2026-12-22T20:54:00Z",
+  "count": 174,
   "incidents": [
     {
       "id": "41E5S3mkTGDfkZuJZH5k",
@@ -1551,56 +1551,6 @@
       "started_at": "2026-09-25T05:17:29Z",
       "resolved_at": null,
       "updated_at": "2026-09-25T05:17:29Z"
-    },
-    {
-      "id": "wkjw4b51h1yq",
-      "provider": "xai",
-      "title": "[Grok Build: Automations] Investigating service degradation - Grok 4.7",
-      "status": "investigating",
-      "impact": "none",
-      "started_at": "2026-09-23T20:28:02Z",
-      "resolved_at": null,
-      "updated_at": "2026-09-23T20:28:02Z"
-    },
-    {
-      "id": "wkjw4b51h1yq",
-      "provider": "xai",
-      "title": "[Grok Build: Cloud Agents] Investigating service degradation - Grok 4.7",
-      "status": "investigating",
-      "impact": "none",
-      "started_at": "2026-09-23T20:28:02Z",
-      "resolved_at": null,
-      "updated_at": "2026-09-23T20:28:02Z"
-    },
-    {
-      "id": "wkjw4b51h1yq",
-      "provider": "xai",
-      "title": "[Grok Build: Terminal UI] Investigating service degradation - Grok 4.7",
-      "status": "investigating",
-      "impact": "none",
-      "started_at": "2026-09-23T20:28:02Z",
-      "resolved_at": null,
-      "updated_at": "2026-09-23T20:28:02Z"
-    },
-    {
-      "id": "wkjw4b51h1yq",
-      "provider": "xai",
-      "title": "[Grok Build: Desktop] Investigating service degradation - Grok 4.7",
-      "status": "investigating",
-      "impact": "none",
-      "started_at": "2026-09-23T20:28:02Z",
-      "resolved_at": null,
-      "updated_at": "2026-09-23T20:28:02Z"
-    },
-    {
-      "id": "wkjw4b51h1yq",
-      "provider": "xai",
-      "title": "[Grok Build: iOS] Investigating service degradation - Grok 4.7",
-      "status": "investigating",
-      "impact": "none",
-      "started_at": "2026-09-23T20:28:02Z",
-      "resolved_at": null,
-      "updated_at": "2026-09-23T20:28:02Z"
     },
     {
       "id": "urn:flashduty:change:7400602416652",

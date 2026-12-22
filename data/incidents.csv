@@ -154,11 +154,6 @@ jb59kzth2pwf,xai,[Grok Bot] Investigating service degradation — Cloud Agents a
 x2g19tzq27sg,xai,[Grok Bot] Investigating service degradation — Grok Bot,investigating,none,2026-09-28T20:23:05Z,,2026-09-28T20:23:05Z
 bfcck6qks18q,xai,[Grok Bot] Investigating service degradation — Grok Bot,investigating,none,2026-09-25T23:47:29Z,,2026-09-25T23:47:29Z
 n540z31sbqp6,xai,[Grok Bot] Investigating service degradation — Grok Bot,investigating,none,2026-09-25T05:17:29Z,,2026-09-25T05:17:29Z
-wkjw4b51h1yq,xai,[Grok Build: Automations] Investigating service degradation - Grok 4.7,investigating,none,2026-09-23T20:28:02Z,,2026-09-23T20:28:02Z
-wkjw4b51h1yq,xai,[Grok Build: Cloud Agents] Investigating service degradation - Grok 4.7,investigating,none,2026-09-23T20:28:02Z,,2026-09-23T20:28:02Z
-wkjw4b51h1yq,xai,[Grok Build: Terminal UI] Investigating service degradation - Grok 4.7,investigating,none,2026-09-23T20:28:02Z,,2026-09-23T20:28:02Z
-wkjw4b51h1yq,xai,[Grok Build: Desktop] Investigating service degradation - Grok 4.7,investigating,none,2026-09-23T20:28:02Z,,2026-09-23T20:28:02Z
-wkjw4b51h1yq,xai,[Grok Build: iOS] Investigating service degradation - Grok 4.7,investigating,none,2026-09-23T20:28:02Z,,2026-09-23T20:28:02Z
 urn:flashduty:change:7400602416652,deepseek,DeepSeek API 性能下降（DeepSeek API Degraded Performance）,resolved,none,2026-12-18T06:22:15Z,2026-12-18T06:22:15Z,2026-12-18T06:22:15Z
 urn:flashduty:change:7388215969500,deepseek,DeepSeek API 部分中断（DeepSeek API Partially Unavailable）,resolved,none,2026-12-15T11:10:13Z,2026-12-15T11:10:13Z,2026-12-15T11:10:13Z
 urn:flashduty:change:7387201450716,deepseek,DeepSeek 网页 部分中断（DeepSeek Web Partially Unavailable）,resolved,none,2026-12-15T05:39:58Z,2026-12-15T05:39:58Z,2026-12-15T05:39:58Z
