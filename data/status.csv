@@ -1,9 +1,9 @@
 provider,name,status,is_available,latency_ms,incident_count,active_incident_title,degraded_components,checked_at,updated_at
-openai,OpenAI,operational,true,1612.99,0,,,2026-12-22T16:16:06Z,2026-12-22T16:16:06Z
-anthropic,Anthropic,operational,true,2253.81,0,,,2026-12-22T16:16:06Z,2026-12-22T16:16:06Z
-google,Google Gemini / Vertex AI,operational,true,789.69,0,,,2026-12-22T16:16:06Z,2026-12-22T16:16:06Z
-xai,xAI,degraded_performance,true,1191.12,160,[Grok API: Chat] Degraded performance on Grok 4.7 Coding,,2026-12-22T16:16:06Z,2026-12-22T16:16:06Z
-mistral,Mistral,partial_outage,true,626.58,1,API Service Degradation,Completion API|Embedding API|OCR API|Agents API|Conversations API|Fine-Tuning API|Audio API|Integrations API|Files API|Batch API|Workflows API|Console|Prompts API|Responses API|Skills API|Vibe,2026-12-22T16:16:06Z,2026-12-22T16:16:06Z
-deepseek,DeepSeek,operational,true,1387.56,0,,,2026-12-22T16:16:06Z,2026-12-22T16:16:06Z
-groq,Groq,operational,true,941.38,0,,,2026-12-22T16:16:06Z,2026-12-22T16:16:06Z
-openrouter,OpenRouter,operational,true,1323.42,0,,,2026-12-22T16:16:06Z,2026-12-22T16:16:06Z
+openai,OpenAI,operational,true,1157.88,0,,,2026-12-22T17:28:18Z,2026-12-22T17:28:18Z
+anthropic,Anthropic,operational,true,643.66,0,,,2026-12-22T17:28:18Z,2026-12-22T17:28:18Z
+google,Google Gemini / Vertex AI,operational,true,474.98,0,,,2026-12-22T17:28:18Z,2026-12-22T17:28:18Z
+xai,xAI,degraded_performance,true,577.07,160,[Grok API: Chat] Degraded performance on Grok 4.7 Coding,,2026-12-22T17:28:18Z,2026-12-22T17:28:18Z
+mistral,Mistral,partial_outage,true,1300.02,1,API Service Degradation,Completion API|Embedding API|OCR API|Agents API|Conversations API|Fine-Tuning API|Audio API|Integrations API|Files API|Batch API|Workflows API|Console|Prompts API|Responses API|Skills API|Vibe,2026-12-22T17:28:18Z,2026-12-22T17:28:18Z
+deepseek,DeepSeek,operational,true,732.58,0,,,2026-12-22T17:28:18Z,2026-12-22T17:28:18Z
+groq,Groq,operational,true,1244.77,0,,,2026-12-22T17:28:18Z,2026-12-22T17:28:18Z
+openrouter,OpenRouter,operational,true,2835.14,0,,,2026-12-22T17:28:18Z,2026-12-22T17:28:18Z
