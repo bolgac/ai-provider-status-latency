@@ -1,9 +1,9 @@
 provider,name,status,is_available,latency_ms,incident_count,active_incident_title,degraded_components,checked_at,updated_at
-openai,OpenAI,operational,true,713.89,0,,,2026-12-23T14:41:45Z,2026-12-23T14:41:45Z
-anthropic,Anthropic,operational,true,512.26,0,,,2026-12-23T14:41:45Z,2026-12-23T14:41:45Z
-google,Google Gemini / Vertex AI,operational,true,615.72,0,,,2026-12-23T14:41:45Z,2026-12-23T14:41:45Z
-xai,xAI,degraded_performance,true,869.29,154,[Grok API: Chat] Degraded performance on Grok 4.7 Coding,,2026-12-23T14:41:45Z,2026-12-23T14:41:45Z
-mistral,Mistral,operational,true,805.93,0,,,2026-12-23T14:41:45Z,2026-12-23T14:41:45Z
-deepseek,DeepSeek,operational,true,647.48,0,,,2026-12-23T14:41:45Z,2026-12-23T14:41:45Z
-groq,Groq,operational,true,774.45,0,,,2026-12-23T14:41:45Z,2026-12-23T14:41:45Z
-openrouter,OpenRouter,operational,true,2808.37,0,,,2026-12-23T14:41:45Z,2026-12-23T14:41:45Z
+openai,OpenAI,operational,true,726.48,0,,,2026-12-23T15:45:01Z,2026-12-23T15:45:01Z
+anthropic,Anthropic,operational,true,737.09,0,,,2026-12-23T15:45:01Z,2026-12-23T15:45:01Z
+google,Google Gemini / Vertex AI,operational,true,1604.55,0,,,2026-12-23T15:45:01Z,2026-12-23T15:45:01Z
+xai,xAI,degraded_performance,true,596.97,154,[Grok API: Chat] Degraded performance on Grok 4.7 Coding,,2026-12-23T15:45:01Z,2026-12-23T15:45:01Z
+mistral,Mistral,operational,true,817.13,0,,,2026-12-23T15:45:01Z,2026-12-23T15:45:01Z
+deepseek,DeepSeek,operational,true,846.96,0,,,2026-12-23T15:45:01Z,2026-12-23T15:45:01Z
+groq,Groq,operational,true,1022.62,0,,,2026-12-23T15:45:01Z,2026-12-23T15:45:01Z
+openrouter,OpenRouter,operational,true,2048.62,0,,,2026-12-23T15:45:01Z,2026-12-23T15:45:01Z
