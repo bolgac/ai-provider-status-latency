@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T06:15:49Z",
-  "checked_at": "2026-12-24T06:15:49Z",
+  "updated_at": "2026-12-24T07:24:18Z",
+  "checked_at": "2026-12-24T07:24:18Z",
   "count": 8,
   "providers": [
     {
@@ -8,96 +8,96 @@
       "name": "OpenAI",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 1147.9,
+      "latency_ms": 639.58,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-24T06:15:49Z",
-      "updated_at": "2026-12-24T06:15:49Z"
+      "checked_at": "2026-12-24T07:24:18Z",
+      "updated_at": "2026-12-24T07:24:18Z"
     },
     {
       "provider": "anthropic",
       "name": "Anthropic",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 741.85,
+      "latency_ms": 570.73,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-24T06:15:49Z",
-      "updated_at": "2026-12-24T06:15:49Z"
+      "checked_at": "2026-12-24T07:24:18Z",
+      "updated_at": "2026-12-24T07:24:18Z"
     },
     {
       "provider": "google",
       "name": "Google Gemini / Vertex AI",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 588.13,
+      "latency_ms": 659.98,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-24T06:15:49Z",
-      "updated_at": "2026-12-24T06:15:49Z"
+      "checked_at": "2026-12-24T07:24:18Z",
+      "updated_at": "2026-12-24T07:24:18Z"
     },
     {
       "provider": "xai",
       "name": "xAI",
       "status": "degraded_performance",
       "is_available": true,
-      "latency_ms": 546.6,
-      "incident_count": 154,
+      "latency_ms": 4310.53,
+      "incident_count": 153,
       "active_incident_title": "[Grok API: Chat] Degraded performance on Grok 4.7 Coding",
       "degraded_components": [],
-      "checked_at": "2026-12-24T06:15:49Z",
-      "updated_at": "2026-12-24T06:15:49Z"
+      "checked_at": "2026-12-24T07:24:18Z",
+      "updated_at": "2026-12-24T07:24:18Z"
     },
     {
       "provider": "mistral",
       "name": "Mistral",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 1512.93,
+      "latency_ms": 595.64,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-24T06:15:49Z",
-      "updated_at": "2026-12-24T06:15:49Z"
+      "checked_at": "2026-12-24T07:24:18Z",
+      "updated_at": "2026-12-24T07:24:18Z"
     },
     {
       "provider": "deepseek",
       "name": "DeepSeek",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 455.95,
+      "latency_ms": 845.6,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-24T06:15:49Z",
-      "updated_at": "2026-12-24T06:15:49Z"
+      "checked_at": "2026-12-24T07:24:18Z",
+      "updated_at": "2026-12-24T07:24:18Z"
     },
     {
       "provider": "groq",
       "name": "Groq",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 673.32,
+      "latency_ms": 1084.08,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-24T06:15:49Z",
-      "updated_at": "2026-12-24T06:15:49Z"
+      "checked_at": "2026-12-24T07:24:18Z",
+      "updated_at": "2026-12-24T07:24:18Z"
     },
     {
       "provider": "openrouter",
       "name": "OpenRouter",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 1774.78,
+      "latency_ms": 755.16,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-24T06:15:49Z",
-      "updated_at": "2026-12-24T06:15:49Z"
+      "checked_at": "2026-12-24T07:24:18Z",
+      "updated_at": "2026-12-24T07:24:18Z"
     }
   ]
 }
