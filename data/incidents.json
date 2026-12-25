@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T23:50:34Z",
-  "count": 172,
+  "updated_at": "2026-12-25T00:52:32Z",
+  "count": 171,
   "incidents": [
     {
       "id": "41E5S3mkTGDfkZuJZH5k",
@@ -1531,16 +1531,6 @@
       "started_at": "2026-09-28T20:23:05Z",
       "resolved_at": null,
       "updated_at": "2026-09-28T20:23:05Z"
-    },
-    {
-      "id": "bfcck6qks18q",
-      "provider": "xai",
-      "title": "[Grok Bot] Investigating service degradation — Grok Bot",
-      "status": "investigating",
-      "impact": "none",
-      "started_at": "2026-09-25T23:47:29Z",
-      "resolved_at": null,
-      "updated_at": "2026-09-25T23:47:29Z"
     },
     {
       "id": "urn:flashduty:change:7400602416652",
