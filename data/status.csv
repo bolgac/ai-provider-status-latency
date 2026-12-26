@@ -1,9 +1,9 @@
 provider,name,status,is_available,latency_ms,incident_count,active_incident_title,degraded_components,checked_at,updated_at
-openai,OpenAI,operational,true,161.96,0,,,2026-12-26T00:14:30Z,2026-12-26T00:14:30Z
-anthropic,Anthropic,operational,true,10.03,0,,,2026-12-26T00:14:30Z,2026-12-26T00:14:30Z
-google,Google Gemini / Vertex AI,operational,true,105.74,0,,,2026-12-26T00:14:30Z,2026-12-26T00:14:30Z
-xai,xAI,degraded_performance,true,207.42,156,[Grok: Android] Issues with images and files in Grok and Imagine,,2026-12-26T00:14:30Z,2026-12-26T00:14:30Z
-mistral,Mistral,operational,true,92.25,0,,,2026-12-26T00:14:30Z,2026-12-26T00:14:30Z
-deepseek,DeepSeek,operational,true,337.15,0,,,2026-12-26T00:14:30Z,2026-12-26T00:14:30Z
-groq,Groq,operational,true,209.7,0,,,2026-12-26T00:14:30Z,2026-12-26T00:14:30Z
-openrouter,OpenRouter,operational,true,29.16,0,,,2026-12-26T00:14:30Z,2026-12-26T00:14:30Z
+openai,OpenAI,operational,true,151.92,0,,,2026-12-26T01:14:37Z,2026-12-26T01:14:37Z
+anthropic,Anthropic,operational,true,9.81,0,,,2026-12-26T01:14:37Z,2026-12-26T01:14:37Z
+google,Google Gemini / Vertex AI,operational,true,101.99,0,,,2026-12-26T01:14:37Z,2026-12-26T01:14:37Z
+xai,xAI,degraded_performance,true,157.35,156,[Grok: Android] Issues with images and files in Grok and Imagine,,2026-12-26T01:14:37Z,2026-12-26T01:14:37Z
+mistral,Mistral,major_outage,true,111.71,1,Mistral Services Impacted,Completion API|Embedding API|Agents API|Conversations API|Audio API|Responses API,2026-12-26T01:14:37Z,2026-12-26T01:14:37Z
+deepseek,DeepSeek,operational,true,296.23,0,,,2026-12-26T01:14:37Z,2026-12-26T01:14:37Z
+groq,Groq,operational,true,192.21,0,,,2026-12-26T01:14:37Z,2026-12-26T01:14:37Z
+openrouter,OpenRouter,operational,true,20.74,0,,,2026-12-26T01:14:37Z,2026-12-26T01:14:37Z
