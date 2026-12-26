@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T16:15:55Z",
-  "checked_at": "2026-12-26T16:15:55Z",
+  "updated_at": "2026-12-26T18:16:05Z",
+  "checked_at": "2026-12-26T18:16:05Z",
   "count": 8,
   "providers": [
     {
@@ -8,55 +8,55 @@
       "name": "OpenAI",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 224.7,
+      "latency_ms": 180.15,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-26T16:15:55Z",
-      "updated_at": "2026-12-26T16:15:55Z"
+      "checked_at": "2026-12-26T18:16:05Z",
+      "updated_at": "2026-12-26T18:16:05Z"
     },
     {
       "provider": "anthropic",
       "name": "Anthropic",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 8.43,
+      "latency_ms": 8.6,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-26T16:15:55Z",
-      "updated_at": "2026-12-26T16:15:55Z"
+      "checked_at": "2026-12-26T18:16:05Z",
+      "updated_at": "2026-12-26T18:16:05Z"
     },
     {
       "provider": "google",
       "name": "Google Gemini / Vertex AI",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 116.25,
+      "latency_ms": 121.32,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-26T16:15:55Z",
-      "updated_at": "2026-12-26T16:15:55Z"
+      "checked_at": "2026-12-26T18:16:05Z",
+      "updated_at": "2026-12-26T18:16:05Z"
     },
     {
       "provider": "xai",
       "name": "xAI",
       "status": "degraded_performance",
       "is_available": true,
-      "latency_ms": 203.35,
+      "latency_ms": 143.93,
       "incident_count": 156,
       "active_incident_title": "[Grok: Android] Issues with images and files in Grok and Imagine",
       "degraded_components": [],
-      "checked_at": "2026-12-26T16:15:55Z",
-      "updated_at": "2026-12-26T16:15:55Z"
+      "checked_at": "2026-12-26T18:16:05Z",
+      "updated_at": "2026-12-26T18:16:05Z"
     },
     {
       "provider": "mistral",
       "name": "Mistral",
       "status": "major_outage",
       "is_available": true,
-      "latency_ms": 111.42,
+      "latency_ms": 89.49,
       "incident_count": 1,
       "active_incident_title": "Mistral Services Impacted",
       "degraded_components": [
@@ -67,44 +67,44 @@
         "Audio API",
         "Responses API"
       ],
-      "checked_at": "2026-12-26T16:15:55Z",
-      "updated_at": "2026-12-26T16:15:55Z"
+      "checked_at": "2026-12-26T18:16:05Z",
+      "updated_at": "2026-12-26T18:16:05Z"
     },
     {
       "provider": "deepseek",
       "name": "DeepSeek",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 292.79,
+      "latency_ms": 297.42,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-26T16:15:55Z",
-      "updated_at": "2026-12-26T16:15:55Z"
+      "checked_at": "2026-12-26T18:16:05Z",
+      "updated_at": "2026-12-26T18:16:05Z"
     },
     {
       "provider": "groq",
       "name": "Groq",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 200.86,
+      "latency_ms": 195.01,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-26T16:15:55Z",
-      "updated_at": "2026-12-26T16:15:55Z"
+      "checked_at": "2026-12-26T18:16:05Z",
+      "updated_at": "2026-12-26T18:16:05Z"
     },
     {
       "provider": "openrouter",
       "name": "OpenRouter",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 23.54,
+      "latency_ms": 23.15,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-26T16:15:55Z",
-      "updated_at": "2026-12-26T16:15:55Z"
+      "checked_at": "2026-12-26T18:16:05Z",
+      "updated_at": "2026-12-26T18:16:05Z"
     }
   ]
 }
