@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T21:21:29Z",
-  "count": 171,
+  "updated_at": "2026-12-26T00:14:30Z",
+  "count": 175,
   "incidents": [
     {
       "id": "41E5S3mkTGDfkZuJZH5k",
@@ -11,6 +11,46 @@
       "started_at": "2026-02-27T12:37:00Z",
       "resolved_at": "2026-02-27T14:35:00Z",
       "updated_at": "2026-03-09T05:25:43Z"
+    },
+    {
+      "id": "ps_36d163df156ff8f1",
+      "provider": "xai",
+      "title": "[Grok: Android] Issues with images and files in Grok and Imagine",
+      "status": "investigating",
+      "impact": "none",
+      "started_at": "2026-12-25T23:24:04Z",
+      "resolved_at": null,
+      "updated_at": "2026-12-25T23:24:04Z"
+    },
+    {
+      "id": "ps_36d163df156ff8f1",
+      "provider": "xai",
+      "title": "[Grok: grok.com] Issues with images and files in Grok and Imagine",
+      "status": "investigating",
+      "impact": "none",
+      "started_at": "2026-12-25T23:24:04Z",
+      "resolved_at": null,
+      "updated_at": "2026-12-25T23:24:04Z"
+    },
+    {
+      "id": "ps_36d163df156ff8f1",
+      "provider": "xai",
+      "title": "[Grok: Imagine] Issues with images and files in Grok and Imagine",
+      "status": "investigating",
+      "impact": "none",
+      "started_at": "2026-12-25T23:24:04Z",
+      "resolved_at": null,
+      "updated_at": "2026-12-25T23:24:04Z"
+    },
+    {
+      "id": "ps_36d163df156ff8f1",
+      "provider": "xai",
+      "title": "[Grok: iOS] Issues with images and files in Grok and Imagine",
+      "status": "investigating",
+      "impact": "none",
+      "started_at": "2026-12-25T23:24:04Z",
+      "resolved_at": null,
+      "updated_at": "2026-12-25T23:24:04Z"
     },
     {
       "id": "ps_50d85c976539a3d4",

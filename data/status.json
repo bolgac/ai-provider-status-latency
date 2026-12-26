@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T21:21:29Z",
-  "checked_at": "2026-12-25T21:21:29Z",
+  "updated_at": "2026-12-26T00:14:30Z",
+  "checked_at": "2026-12-26T00:14:30Z",
   "count": 8,
   "providers": [
     {
@@ -8,96 +8,96 @@
       "name": "OpenAI",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 226.51,
+      "latency_ms": 161.96,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-25T21:21:29Z",
-      "updated_at": "2026-12-25T21:21:29Z"
+      "checked_at": "2026-12-26T00:14:30Z",
+      "updated_at": "2026-12-26T00:14:30Z"
     },
     {
       "provider": "anthropic",
       "name": "Anthropic",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 8.73,
+      "latency_ms": 10.03,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-25T21:21:29Z",
-      "updated_at": "2026-12-25T21:21:29Z"
+      "checked_at": "2026-12-26T00:14:30Z",
+      "updated_at": "2026-12-26T00:14:30Z"
     },
     {
       "provider": "google",
       "name": "Google Gemini / Vertex AI",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 129.96,
+      "latency_ms": 105.74,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-25T21:21:29Z",
-      "updated_at": "2026-12-25T21:21:29Z"
+      "checked_at": "2026-12-26T00:14:30Z",
+      "updated_at": "2026-12-26T00:14:30Z"
     },
     {
       "provider": "xai",
       "name": "xAI",
       "status": "degraded_performance",
       "is_available": true,
-      "latency_ms": 168.2,
-      "incident_count": 152,
-      "active_incident_title": "[Grok API: Chat] Degraded performance on Grok 4.7 Coding",
+      "latency_ms": 207.42,
+      "incident_count": 156,
+      "active_incident_title": "[Grok: Android] Issues with images and files in Grok and Imagine",
       "degraded_components": [],
-      "checked_at": "2026-12-25T21:21:29Z",
-      "updated_at": "2026-12-25T21:21:29Z"
+      "checked_at": "2026-12-26T00:14:30Z",
+      "updated_at": "2026-12-26T00:14:30Z"
     },
     {
       "provider": "mistral",
       "name": "Mistral",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 92.92,
+      "latency_ms": 92.25,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-25T21:21:29Z",
-      "updated_at": "2026-12-25T21:21:29Z"
+      "checked_at": "2026-12-26T00:14:30Z",
+      "updated_at": "2026-12-26T00:14:30Z"
     },
     {
       "provider": "deepseek",
       "name": "DeepSeek",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 303.06,
+      "latency_ms": 337.15,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-25T21:21:29Z",
-      "updated_at": "2026-12-25T21:21:29Z"
+      "checked_at": "2026-12-26T00:14:30Z",
+      "updated_at": "2026-12-26T00:14:30Z"
     },
     {
       "provider": "groq",
       "name": "Groq",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 198.6,
+      "latency_ms": 209.7,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-25T21:21:29Z",
-      "updated_at": "2026-12-25T21:21:29Z"
+      "checked_at": "2026-12-26T00:14:30Z",
+      "updated_at": "2026-12-26T00:14:30Z"
     },
     {
       "provider": "openrouter",
       "name": "OpenRouter",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 31.32,
+      "latency_ms": 29.16,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-25T21:21:29Z",
-      "updated_at": "2026-12-25T21:21:29Z"
+      "checked_at": "2026-12-26T00:14:30Z",
+      "updated_at": "2026-12-26T00:14:30Z"
     }
   ]
 }
