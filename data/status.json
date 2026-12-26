@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T05:14:57Z",
-  "checked_at": "2026-12-26T05:14:57Z",
+  "updated_at": "2026-12-26T07:15:06Z",
+  "checked_at": "2026-12-26T07:15:06Z",
   "count": 8,
   "providers": [
     {
@@ -8,55 +8,55 @@
       "name": "OpenAI",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 207.26,
+      "latency_ms": 183.78,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-26T05:14:57Z",
-      "updated_at": "2026-12-26T05:14:57Z"
+      "checked_at": "2026-12-26T07:15:06Z",
+      "updated_at": "2026-12-26T07:15:06Z"
     },
     {
       "provider": "anthropic",
       "name": "Anthropic",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 8.52,
+      "latency_ms": 10.08,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-26T05:14:57Z",
-      "updated_at": "2026-12-26T05:14:57Z"
+      "checked_at": "2026-12-26T07:15:06Z",
+      "updated_at": "2026-12-26T07:15:06Z"
     },
     {
       "provider": "google",
       "name": "Google Gemini / Vertex AI",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 102.47,
+      "latency_ms": 110.62,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-26T05:14:57Z",
-      "updated_at": "2026-12-26T05:14:57Z"
+      "checked_at": "2026-12-26T07:15:06Z",
+      "updated_at": "2026-12-26T07:15:06Z"
     },
     {
       "provider": "xai",
       "name": "xAI",
       "status": "degraded_performance",
       "is_available": true,
-      "latency_ms": 241.48,
+      "latency_ms": 143.09,
       "incident_count": 156,
       "active_incident_title": "[Grok: Android] Issues with images and files in Grok and Imagine",
       "degraded_components": [],
-      "checked_at": "2026-12-26T05:14:57Z",
-      "updated_at": "2026-12-26T05:14:57Z"
+      "checked_at": "2026-12-26T07:15:06Z",
+      "updated_at": "2026-12-26T07:15:06Z"
     },
     {
       "provider": "mistral",
       "name": "Mistral",
       "status": "major_outage",
       "is_available": true,
-      "latency_ms": 94.46,
+      "latency_ms": 98.38,
       "incident_count": 1,
       "active_incident_title": "Mistral Services Impacted",
       "degraded_components": [
@@ -67,44 +67,44 @@
         "Audio API",
         "Responses API"
       ],
-      "checked_at": "2026-12-26T05:14:57Z",
-      "updated_at": "2026-12-26T05:14:57Z"
+      "checked_at": "2026-12-26T07:15:06Z",
+      "updated_at": "2026-12-26T07:15:06Z"
     },
     {
       "provider": "deepseek",
       "name": "DeepSeek",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 295.66,
+      "latency_ms": 378.68,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-26T05:14:57Z",
-      "updated_at": "2026-12-26T05:14:57Z"
+      "checked_at": "2026-12-26T07:15:06Z",
+      "updated_at": "2026-12-26T07:15:06Z"
     },
     {
       "provider": "groq",
       "name": "Groq",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 200.04,
+      "latency_ms": 195.64,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-26T05:14:57Z",
-      "updated_at": "2026-12-26T05:14:57Z"
+      "checked_at": "2026-12-26T07:15:06Z",
+      "updated_at": "2026-12-26T07:15:06Z"
     },
     {
       "provider": "openrouter",
       "name": "OpenRouter",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 19.77,
+      "latency_ms": 24.65,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-26T05:14:57Z",
-      "updated_at": "2026-12-26T05:14:57Z"
+      "checked_at": "2026-12-26T07:15:06Z",
+      "updated_at": "2026-12-26T07:15:06Z"
     }
   ]
 }
