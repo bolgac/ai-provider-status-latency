@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T20:16:15Z",
-  "count": 177,
+  "updated_at": "2026-12-26T21:16:21Z",
+  "count": 178,
   "incidents": [
     {
       "id": "41E5S3mkTGDfkZuJZH5k",
@@ -1571,6 +1571,16 @@
       "started_at": "2026-09-28T20:23:05Z",
       "resolved_at": null,
       "updated_at": "2026-09-28T20:23:05Z"
+    },
+    {
+      "id": "36fc1095-8a41-451f-8c84-c7712612414f",
+      "provider": "mistral",
+      "title": "Investigating issue with Workflows Managed Deployments",
+      "status": "identified",
+      "impact": "minor",
+      "started_at": "2026-12-26T20:49:02Z",
+      "resolved_at": null,
+      "updated_at": "2026-12-26T21:01:04Z"
     },
     {
       "id": "2ec0fb3d-a4ea-4184-9d28-85d82cf1f413",
