@@ -156,7 +156,7 @@ dk1g1h4q8yf8,xai,[Grok Bot] Investigating service degradation - xAI models,inves
 jb59kzth2pwf,xai,[Grok Build: Cloud Agents] Investigating service degradation — Cloud Agents and Grok Bot,investigating,none,2026-09-29T14:25:00Z,,2026-09-29T14:25:00Z
 jb59kzth2pwf,xai,[Grok Bot] Investigating service degradation — Cloud Agents and Grok Bot,investigating,none,2026-09-29T14:25:00Z,,2026-09-29T14:25:00Z
 x2g19tzq27sg,xai,[Grok Bot] Investigating service degradation — Grok Bot,investigating,none,2026-09-28T20:23:05Z,,2026-09-28T20:23:05Z
-2ec0fb3d-a4ea-4184-9d28-85d82cf1f413,mistral,Mistral Services Impacted,investigating,critical,2026-12-26T00:57:06Z,,2026-12-26T01:11:28Z
+2ec0fb3d-a4ea-4184-9d28-85d82cf1f413,mistral,Mistral Services Impacted,investigating,critical,2026-12-26T00:57:06Z,,2026-12-26T01:41:27Z
 urn:flashduty:change:7400602416652,deepseek,DeepSeek API 性能下降（DeepSeek API Degraded Performance）,resolved,none,2026-12-18T06:22:15Z,2026-12-18T06:22:15Z,2026-12-18T06:22:15Z
 urn:flashduty:change:7388215969500,deepseek,DeepSeek API 部分中断（DeepSeek API Partially Unavailable）,resolved,none,2026-12-15T11:10:13Z,2026-12-15T11:10:13Z,2026-12-15T11:10:13Z
 urn:flashduty:change:7387201450716,deepseek,DeepSeek 网页 部分中断（DeepSeek Web Partially Unavailable）,resolved,none,2026-12-15T05:39:58Z,2026-12-15T05:39:58Z,2026-12-15T05:39:58Z

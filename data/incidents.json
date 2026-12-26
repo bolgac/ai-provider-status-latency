@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T01:14:37Z",
+  "updated_at": "2026-12-26T03:14:47Z",
   "count": 176,
   "incidents": [
     {
@@ -1580,7 +1580,7 @@
       "impact": "critical",
       "started_at": "2026-12-26T00:57:06Z",
       "resolved_at": null,
-      "updated_at": "2026-12-26T01:11:28Z"
+      "updated_at": "2026-12-26T01:41:27Z"
     },
     {
       "id": "urn:flashduty:change:7400602416652",
