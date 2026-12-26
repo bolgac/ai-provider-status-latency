@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T07:15:06Z",
-  "count": 176,
+  "updated_at": "2026-12-26T08:15:12Z",
+  "count": 177,
   "incidents": [
     {
       "id": "41E5S3mkTGDfkZuJZH5k",
@@ -1581,6 +1581,16 @@
       "started_at": "2026-12-26T00:57:06Z",
       "resolved_at": null,
       "updated_at": "2026-12-26T05:27:21Z"
+    },
+    {
+      "id": "urn:flashduty:change:7436185688794",
+      "provider": "deepseek",
+      "title": "DeepSeek Web/API Partially Unavailable",
+      "status": "resolved",
+      "impact": "none",
+      "started_at": "2026-12-26T06:50:00Z",
+      "resolved_at": "2026-12-26T06:50:00Z",
+      "updated_at": "2026-12-26T06:50:00Z"
     },
     {
       "id": "urn:flashduty:change:7400602416652",
