@@ -1,7 +1,17 @@
 {
-  "updated_at": "2026-12-27T11:17:34Z",
-  "count": 176,
+  "updated_at": "2026-12-27T12:17:40Z",
+  "count": 177,
   "incidents": [
+    {
+      "id": "vvbkfxvwkx5m",
+      "provider": "anthropic",
+      "title": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
+      "status": "monitoring",
+      "impact": "minor",
+      "started_at": "2026-12-27T11:21:30Z",
+      "resolved_at": null,
+      "updated_at": "2026-12-27T12:13:28Z"
+    },
     {
       "id": "41E5S3mkTGDfkZuJZH5k",
       "provider": "google",

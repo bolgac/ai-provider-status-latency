@@ -1,9 +1,9 @@
 provider,name,status,is_available,latency_ms,incident_count,active_incident_title,degraded_components,checked_at,updated_at
-openai,OpenAI,operational,true,178.09,0,,,2026-12-27T11:17:34Z,2026-12-27T11:17:34Z
-anthropic,Anthropic,operational,true,8.91,0,,,2026-12-27T11:17:34Z,2026-12-27T11:17:34Z
-google,Google Gemini / Vertex AI,operational,true,115.46,0,,,2026-12-27T11:17:34Z,2026-12-27T11:17:34Z
-xai,xAI,degraded_performance,true,158.79,156,[Grok: Android] Issues with images and files in Grok and Imagine,,2026-12-27T11:17:34Z,2026-12-27T11:17:34Z
-mistral,Mistral,operational,true,123.55,0,,,2026-12-27T11:17:34Z,2026-12-27T11:17:34Z
-deepseek,DeepSeek,operational,true,298.31,0,,,2026-12-27T11:17:34Z,2026-12-27T11:17:34Z
-groq,Groq,operational,true,191.97,0,,,2026-12-27T11:17:34Z,2026-12-27T11:17:34Z
-openrouter,OpenRouter,operational,true,23.59,0,,,2026-12-27T11:17:34Z,2026-12-27T11:17:34Z
+openai,OpenAI,operational,true,211.38,0,,,2026-12-27T12:17:40Z,2026-12-27T12:17:40Z
+anthropic,Anthropic,degraded_performance,true,10.59,1,Some Claude Code on the web and Claude Cowork sessions unresponsive,Claude Code|Claude Cowork,2026-12-27T12:17:40Z,2026-12-27T12:17:40Z
+google,Google Gemini / Vertex AI,operational,true,116.38,0,,,2026-12-27T12:17:40Z,2026-12-27T12:17:40Z
+xai,xAI,degraded_performance,true,157.7,156,[Grok: Android] Issues with images and files in Grok and Imagine,,2026-12-27T12:17:40Z,2026-12-27T12:17:40Z
+mistral,Mistral,operational,true,97.34,0,,,2026-12-27T12:17:40Z,2026-12-27T12:17:40Z
+deepseek,DeepSeek,operational,true,315.18,0,,,2026-12-27T12:17:40Z,2026-12-27T12:17:40Z
+groq,Groq,operational,true,193.59,0,,,2026-12-27T12:17:40Z,2026-12-27T12:17:40Z
+openrouter,OpenRouter,operational,true,24.17,0,,,2026-12-27T12:17:40Z,2026-12-27T12:17:40Z

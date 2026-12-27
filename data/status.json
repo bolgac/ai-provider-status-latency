@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T11:17:34Z",
-  "checked_at": "2026-12-27T11:17:34Z",
+  "updated_at": "2026-12-27T12:17:40Z",
+  "checked_at": "2026-12-27T12:17:40Z",
   "count": 8,
   "providers": [
     {
@@ -8,96 +8,99 @@
       "name": "OpenAI",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 178.09,
+      "latency_ms": 211.38,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-27T11:17:34Z",
-      "updated_at": "2026-12-27T11:17:34Z"
+      "checked_at": "2026-12-27T12:17:40Z",
+      "updated_at": "2026-12-27T12:17:40Z"
     },
     {
       "provider": "anthropic",
       "name": "Anthropic",
-      "status": "operational",
+      "status": "degraded_performance",
       "is_available": true,
-      "latency_ms": 8.91,
-      "incident_count": 0,
-      "active_incident_title": null,
-      "degraded_components": [],
-      "checked_at": "2026-12-27T11:17:34Z",
-      "updated_at": "2026-12-27T11:17:34Z"
+      "latency_ms": 10.59,
+      "incident_count": 1,
+      "active_incident_title": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
+      "degraded_components": [
+        "Claude Code",
+        "Claude Cowork"
+      ],
+      "checked_at": "2026-12-27T12:17:40Z",
+      "updated_at": "2026-12-27T12:17:40Z"
     },
     {
       "provider": "google",
       "name": "Google Gemini / Vertex AI",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 115.46,
+      "latency_ms": 116.38,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-27T11:17:34Z",
-      "updated_at": "2026-12-27T11:17:34Z"
+      "checked_at": "2026-12-27T12:17:40Z",
+      "updated_at": "2026-12-27T12:17:40Z"
     },
     {
       "provider": "xai",
       "name": "xAI",
       "status": "degraded_performance",
       "is_available": true,
-      "latency_ms": 158.79,
+      "latency_ms": 157.7,
       "incident_count": 156,
       "active_incident_title": "[Grok: Android] Issues with images and files in Grok and Imagine",
       "degraded_components": [],
-      "checked_at": "2026-12-27T11:17:34Z",
-      "updated_at": "2026-12-27T11:17:34Z"
+      "checked_at": "2026-12-27T12:17:40Z",
+      "updated_at": "2026-12-27T12:17:40Z"
     },
     {
       "provider": "mistral",
       "name": "Mistral",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 123.55,
+      "latency_ms": 97.34,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-27T11:17:34Z",
-      "updated_at": "2026-12-27T11:17:34Z"
+      "checked_at": "2026-12-27T12:17:40Z",
+      "updated_at": "2026-12-27T12:17:40Z"
     },
     {
       "provider": "deepseek",
       "name": "DeepSeek",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 298.31,
+      "latency_ms": 315.18,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-27T11:17:34Z",
-      "updated_at": "2026-12-27T11:17:34Z"
+      "checked_at": "2026-12-27T12:17:40Z",
+      "updated_at": "2026-12-27T12:17:40Z"
     },
     {
       "provider": "groq",
       "name": "Groq",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 191.97,
+      "latency_ms": 193.59,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-27T11:17:34Z",
-      "updated_at": "2026-12-27T11:17:34Z"
+      "checked_at": "2026-12-27T12:17:40Z",
+      "updated_at": "2026-12-27T12:17:40Z"
     },
     {
       "provider": "openrouter",
       "name": "OpenRouter",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 23.59,
+      "latency_ms": 24.17,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-27T11:17:34Z",
-      "updated_at": "2026-12-27T11:17:34Z"
+      "checked_at": "2026-12-27T12:17:40Z",
+      "updated_at": "2026-12-27T12:17:40Z"
     }
   ]
 }
