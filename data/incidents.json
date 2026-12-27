@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T01:16:42Z",
-  "count": 178,
+  "updated_at": "2026-12-27T02:16:47Z",
+  "count": 177,
   "incidents": [
     {
       "id": "41E5S3mkTGDfkZuJZH5k",
@@ -1581,16 +1581,6 @@
       "started_at": "2026-12-26T20:49:02Z",
       "resolved_at": null,
       "updated_at": "2026-12-26T21:01:04Z"
-    },
-    {
-      "id": "2ec0fb3d-a4ea-4184-9d28-85d82cf1f413",
-      "provider": "mistral",
-      "title": "Mistral Services Impacted",
-      "status": "identified",
-      "impact": "critical",
-      "started_at": "2026-12-26T00:57:06Z",
-      "resolved_at": null,
-      "updated_at": "2026-12-26T05:27:21Z"
     },
     {
       "id": "urn:flashduty:change:7436185688794",
