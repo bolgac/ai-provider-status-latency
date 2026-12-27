@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T02:16:47Z",
-  "checked_at": "2026-12-27T02:16:47Z",
+  "updated_at": "2026-12-27T03:16:53Z",
+  "checked_at": "2026-12-27T03:16:53Z",
   "count": 8,
   "providers": [
     {
@@ -8,98 +8,98 @@
       "name": "OpenAI",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 580.8,
+      "latency_ms": 182.37,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-27T02:16:47Z",
-      "updated_at": "2026-12-27T02:16:47Z"
+      "checked_at": "2026-12-27T03:16:53Z",
+      "updated_at": "2026-12-27T03:16:53Z"
     },
     {
       "provider": "anthropic",
       "name": "Anthropic",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 8.91,
+      "latency_ms": 8.52,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-27T02:16:47Z",
-      "updated_at": "2026-12-27T02:16:47Z"
+      "checked_at": "2026-12-27T03:16:53Z",
+      "updated_at": "2026-12-27T03:16:53Z"
     },
     {
       "provider": "google",
       "name": "Google Gemini / Vertex AI",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 113.24,
+      "latency_ms": 111.35,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-27T02:16:47Z",
-      "updated_at": "2026-12-27T02:16:47Z"
+      "checked_at": "2026-12-27T03:16:53Z",
+      "updated_at": "2026-12-27T03:16:53Z"
     },
     {
       "provider": "xai",
       "name": "xAI",
       "status": "degraded_performance",
       "is_available": true,
-      "latency_ms": 159.13,
+      "latency_ms": 162.34,
       "incident_count": 156,
       "active_incident_title": "[Grok: Android] Issues with images and files in Grok and Imagine",
       "degraded_components": [],
-      "checked_at": "2026-12-27T02:16:47Z",
-      "updated_at": "2026-12-27T02:16:47Z"
+      "checked_at": "2026-12-27T03:16:53Z",
+      "updated_at": "2026-12-27T03:16:53Z"
     },
     {
       "provider": "mistral",
       "name": "Mistral",
       "status": "degraded_performance",
       "is_available": true,
-      "latency_ms": 79.98,
+      "latency_ms": 81.56,
       "incident_count": 1,
       "active_incident_title": "Investigating issue with Workflows Managed Deployments",
       "degraded_components": [
         "Workflows API"
       ],
-      "checked_at": "2026-12-27T02:16:47Z",
-      "updated_at": "2026-12-27T02:16:47Z"
+      "checked_at": "2026-12-27T03:16:53Z",
+      "updated_at": "2026-12-27T03:16:53Z"
     },
     {
       "provider": "deepseek",
       "name": "DeepSeek",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 319.83,
+      "latency_ms": 359.32,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-27T02:16:47Z",
-      "updated_at": "2026-12-27T02:16:47Z"
+      "checked_at": "2026-12-27T03:16:53Z",
+      "updated_at": "2026-12-27T03:16:53Z"
     },
     {
       "provider": "groq",
       "name": "Groq",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 193.56,
+      "latency_ms": 198.75,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-27T02:16:47Z",
-      "updated_at": "2026-12-27T02:16:47Z"
+      "checked_at": "2026-12-27T03:16:53Z",
+      "updated_at": "2026-12-27T03:16:53Z"
     },
     {
       "provider": "openrouter",
       "name": "OpenRouter",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 22.06,
+      "latency_ms": 19.83,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-27T02:16:47Z",
-      "updated_at": "2026-12-27T02:16:47Z"
+      "checked_at": "2026-12-27T03:16:53Z",
+      "updated_at": "2026-12-27T03:16:53Z"
     }
   ]
 }
