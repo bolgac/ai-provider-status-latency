@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T03:45:50Z",
-  "checked_at": "2026-12-28T03:45:50Z",
+  "updated_at": "2026-12-28T05:46:00Z",
+  "checked_at": "2026-12-28T05:46:00Z",
   "count": 8,
   "providers": [
     {
@@ -8,96 +8,96 @@
       "name": "OpenAI",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 219.21,
+      "latency_ms": 208.9,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-28T03:45:50Z",
-      "updated_at": "2026-12-28T03:45:50Z"
+      "checked_at": "2026-12-28T05:46:00Z",
+      "updated_at": "2026-12-28T05:46:00Z"
     },
     {
       "provider": "anthropic",
       "name": "Anthropic",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 8.84,
+      "latency_ms": 10.63,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-28T03:45:50Z",
-      "updated_at": "2026-12-28T03:45:50Z"
+      "checked_at": "2026-12-28T05:46:00Z",
+      "updated_at": "2026-12-28T05:46:00Z"
     },
     {
       "provider": "google",
       "name": "Google Gemini / Vertex AI",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 107.19,
+      "latency_ms": 106.96,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-28T03:45:50Z",
-      "updated_at": "2026-12-28T03:45:50Z"
+      "checked_at": "2026-12-28T05:46:00Z",
+      "updated_at": "2026-12-28T05:46:00Z"
     },
     {
       "provider": "xai",
       "name": "xAI",
       "status": "degraded_performance",
       "is_available": true,
-      "latency_ms": 144.21,
+      "latency_ms": 157.02,
       "incident_count": 155,
       "active_incident_title": "[Grok: Android] Issues with images and files in Grok and Imagine",
       "degraded_components": [],
-      "checked_at": "2026-12-28T03:45:50Z",
-      "updated_at": "2026-12-28T03:45:50Z"
+      "checked_at": "2026-12-28T05:46:00Z",
+      "updated_at": "2026-12-28T05:46:00Z"
     },
     {
       "provider": "mistral",
       "name": "Mistral",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 76.07,
+      "latency_ms": 75.34,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-28T03:45:50Z",
-      "updated_at": "2026-12-28T03:45:50Z"
+      "checked_at": "2026-12-28T05:46:00Z",
+      "updated_at": "2026-12-28T05:46:00Z"
     },
     {
       "provider": "deepseek",
       "name": "DeepSeek",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 294.19,
+      "latency_ms": 288.28,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-28T03:45:50Z",
-      "updated_at": "2026-12-28T03:45:50Z"
+      "checked_at": "2026-12-28T05:46:00Z",
+      "updated_at": "2026-12-28T05:46:00Z"
     },
     {
       "provider": "groq",
       "name": "Groq",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 194.06,
+      "latency_ms": 195.57,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-28T03:45:50Z",
-      "updated_at": "2026-12-28T03:45:50Z"
+      "checked_at": "2026-12-28T05:46:00Z",
+      "updated_at": "2026-12-28T05:46:00Z"
     },
     {
       "provider": "openrouter",
       "name": "OpenRouter",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 23.14,
+      "latency_ms": 21.3,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-28T03:45:50Z",
-      "updated_at": "2026-12-28T03:45:50Z"
+      "checked_at": "2026-12-28T05:46:00Z",
+      "updated_at": "2026-12-28T05:46:00Z"
     }
   ]
 }
