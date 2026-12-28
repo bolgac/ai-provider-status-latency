@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T19:47:11Z",
-  "count": 179,
+  "updated_at": "2026-12-28T20:47:17Z",
+  "count": 174,
   "incidents": [
     {
       "id": "41E5S3mkTGDfkZuJZH5k",
@@ -1551,56 +1551,6 @@
       "started_at": "2026-10-03T06:50:57Z",
       "resolved_at": null,
       "updated_at": "2026-10-03T06:50:57Z"
-    },
-    {
-      "id": "dk1g1h4q8yf8",
-      "provider": "xai",
-      "title": "[Grok Build: Cloud Agents] Investigating service degradation - xAI models",
-      "status": "investigating",
-      "impact": "none",
-      "started_at": "2026-09-29T19:43:08Z",
-      "resolved_at": null,
-      "updated_at": "2026-09-29T19:43:08Z"
-    },
-    {
-      "id": "dk1g1h4q8yf8",
-      "provider": "xai",
-      "title": "[Grok Build: Terminal UI] Investigating service degradation - xAI models",
-      "status": "investigating",
-      "impact": "none",
-      "started_at": "2026-09-29T19:43:08Z",
-      "resolved_at": null,
-      "updated_at": "2026-09-29T19:43:08Z"
-    },
-    {
-      "id": "dk1g1h4q8yf8",
-      "provider": "xai",
-      "title": "[Grok Build: Desktop] Investigating service degradation - xAI models",
-      "status": "investigating",
-      "impact": "none",
-      "started_at": "2026-09-29T19:43:08Z",
-      "resolved_at": null,
-      "updated_at": "2026-09-29T19:43:08Z"
-    },
-    {
-      "id": "dk1g1h4q8yf8",
-      "provider": "xai",
-      "title": "[Grok Build: iOS] Investigating service degradation - xAI models",
-      "status": "investigating",
-      "impact": "none",
-      "started_at": "2026-09-29T19:43:08Z",
-      "resolved_at": null,
-      "updated_at": "2026-09-29T19:43:08Z"
-    },
-    {
-      "id": "dk1g1h4q8yf8",
-      "provider": "xai",
-      "title": "[Grok Bot] Investigating service degradation - xAI models",
-      "status": "investigating",
-      "impact": "none",
-      "started_at": "2026-09-29T19:43:08Z",
-      "resolved_at": null,
-      "updated_at": "2026-09-29T19:43:08Z"
     },
     {
       "id": "urn:flashduty:change:7436185688794",
