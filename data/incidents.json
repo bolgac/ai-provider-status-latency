@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T13:46:37Z",
-  "count": 175,
+  "updated_at": "2026-12-28T14:46:43Z",
+  "count": 181,
   "incidents": [
     {
       "id": "41E5S3mkTGDfkZuJZH5k",
@@ -11,6 +11,66 @@
       "started_at": "2026-02-27T12:37:00Z",
       "resolved_at": "2026-02-27T14:35:00Z",
       "updated_at": "2026-03-09T05:25:43Z"
+    },
+    {
+      "id": "ps_c494e673ba959963",
+      "provider": "xai",
+      "title": "[Grok Build: Automations] Degraded agent performance requests on Default and Grok models",
+      "status": "investigating",
+      "impact": "minor",
+      "started_at": "2026-12-28T13:53:01Z",
+      "resolved_at": null,
+      "updated_at": "2026-12-28T13:53:01Z"
+    },
+    {
+      "id": "ps_c494e673ba959963",
+      "provider": "xai",
+      "title": "[Grok Build: Cloud Agents] Degraded agent performance requests on Default and Grok models",
+      "status": "investigating",
+      "impact": "minor",
+      "started_at": "2026-12-28T13:53:01Z",
+      "resolved_at": null,
+      "updated_at": "2026-12-28T13:53:01Z"
+    },
+    {
+      "id": "ps_c494e673ba959963",
+      "provider": "xai",
+      "title": "[Grok Build: Terminal UI] Degraded agent performance requests on Default and Grok models",
+      "status": "investigating",
+      "impact": "minor",
+      "started_at": "2026-12-28T13:53:01Z",
+      "resolved_at": null,
+      "updated_at": "2026-12-28T13:53:01Z"
+    },
+    {
+      "id": "ps_c494e673ba959963",
+      "provider": "xai",
+      "title": "[Grok Build: cursor.com] Degraded agent performance requests on Default and Grok models",
+      "status": "investigating",
+      "impact": "minor",
+      "started_at": "2026-12-28T13:53:01Z",
+      "resolved_at": null,
+      "updated_at": "2026-12-28T13:53:01Z"
+    },
+    {
+      "id": "ps_c494e673ba959963",
+      "provider": "xai",
+      "title": "[Grok Build: Desktop] Degraded agent performance requests on Default and Grok models",
+      "status": "investigating",
+      "impact": "minor",
+      "started_at": "2026-12-28T13:53:01Z",
+      "resolved_at": null,
+      "updated_at": "2026-12-28T13:53:01Z"
+    },
+    {
+      "id": "ps_c494e673ba959963",
+      "provider": "xai",
+      "title": "[Grok Bot] Degraded agent performance requests on Default and Grok models",
+      "status": "investigating",
+      "impact": "minor",
+      "started_at": "2026-12-28T13:53:01Z",
+      "resolved_at": null,
+      "updated_at": "2026-12-28T13:53:01Z"
     },
     {
       "id": "ps_36d163df156ff8f1",
