@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T16:46:54Z",
-  "count": 181,
+  "updated_at": "2026-12-28T18:47:04Z",
+  "count": 179,
   "incidents": [
     {
       "id": "41E5S3mkTGDfkZuJZH5k",
@@ -1601,26 +1601,6 @@
       "started_at": "2026-09-29T19:43:08Z",
       "resolved_at": null,
       "updated_at": "2026-09-29T19:43:08Z"
-    },
-    {
-      "id": "jb59kzth2pwf",
-      "provider": "xai",
-      "title": "[Grok Build: Cloud Agents] Investigating service degradation — Cloud Agents and Grok Bot",
-      "status": "investigating",
-      "impact": "none",
-      "started_at": "2026-09-29T14:25:00Z",
-      "resolved_at": null,
-      "updated_at": "2026-09-29T14:25:00Z"
-    },
-    {
-      "id": "jb59kzth2pwf",
-      "provider": "xai",
-      "title": "[Grok Bot] Investigating service degradation — Cloud Agents and Grok Bot",
-      "status": "investigating",
-      "impact": "none",
-      "started_at": "2026-09-29T14:25:00Z",
-      "resolved_at": null,
-      "updated_at": "2026-09-29T14:25:00Z"
     },
     {
       "id": "urn:flashduty:change:7436185688794",
