@@ -1,9 +1,9 @@
 provider,name,status,is_available,latency_ms,incident_count,active_incident_title,degraded_components,checked_at,updated_at
-openai,OpenAI,operational,true,179.35,0,,,2026-12-29T02:47:49Z,2026-12-29T02:47:49Z
-anthropic,Anthropic,operational,true,7.94,0,,,2026-12-29T02:47:49Z,2026-12-29T02:47:49Z
-google,Google Gemini / Vertex AI,operational,true,109.04,0,,,2026-12-29T02:47:49Z,2026-12-29T02:47:49Z
-xai,xAI,degraded_performance,true,425.24,154,[Grok Build: Automations] Degraded agent performance requests on Default and Grok models,,2026-12-29T02:47:49Z,2026-12-29T02:47:49Z
-mistral,Mistral,operational,true,85.43,0,,,2026-12-29T02:47:49Z,2026-12-29T02:47:49Z
-deepseek,DeepSeek,operational,true,301.59,0,,,2026-12-29T02:47:49Z,2026-12-29T02:47:49Z
-groq,Groq,operational,true,197.5,0,,,2026-12-29T02:47:49Z,2026-12-29T02:47:49Z
-openrouter,OpenRouter,operational,true,20.4,0,,,2026-12-29T02:47:49Z,2026-12-29T02:47:49Z
+openai,OpenAI,operational,true,202.31,0,,,2026-12-29T03:47:55Z,2026-12-29T03:47:55Z
+anthropic,Anthropic,operational,true,8.25,0,,,2026-12-29T03:47:55Z,2026-12-29T03:47:55Z
+google,Google Gemini / Vertex AI,operational,true,102.25,0,,,2026-12-29T03:47:55Z,2026-12-29T03:47:55Z
+xai,xAI,degraded_performance,true,153.1,154,[Grok Build: Automations] Degraded agent performance requests on Default and Grok models,,2026-12-29T03:47:55Z,2026-12-29T03:47:55Z
+mistral,Mistral,operational,true,94.43,0,,,2026-12-29T03:47:55Z,2026-12-29T03:47:55Z
+deepseek,DeepSeek,operational,true,321.0,0,,,2026-12-29T03:47:55Z,2026-12-29T03:47:55Z
+groq,Groq,operational,true,202.46,0,,,2026-12-29T03:47:55Z,2026-12-29T03:47:55Z
+openrouter,OpenRouter,operational,true,21.92,0,,,2026-12-29T03:47:55Z,2026-12-29T03:47:55Z
