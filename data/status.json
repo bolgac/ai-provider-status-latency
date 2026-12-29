@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T08:48:20Z",
-  "checked_at": "2026-12-29T08:48:20Z",
+  "updated_at": "2026-12-29T09:48:26Z",
+  "checked_at": "2026-12-29T09:48:26Z",
   "count": 8,
   "providers": [
     {
@@ -8,100 +8,96 @@
       "name": "OpenAI",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 229.37,
+      "latency_ms": 173.66,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-29T08:48:20Z",
-      "updated_at": "2026-12-29T08:48:20Z"
+      "checked_at": "2026-12-29T09:48:26Z",
+      "updated_at": "2026-12-29T09:48:26Z"
     },
     {
       "provider": "anthropic",
       "name": "Anthropic",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 9.63,
+      "latency_ms": 10.38,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-29T08:48:20Z",
-      "updated_at": "2026-12-29T08:48:20Z"
+      "checked_at": "2026-12-29T09:48:26Z",
+      "updated_at": "2026-12-29T09:48:26Z"
     },
     {
       "provider": "google",
       "name": "Google Gemini / Vertex AI",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 114.92,
+      "latency_ms": 113.75,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-29T08:48:20Z",
-      "updated_at": "2026-12-29T08:48:20Z"
+      "checked_at": "2026-12-29T09:48:26Z",
+      "updated_at": "2026-12-29T09:48:26Z"
     },
     {
       "provider": "xai",
       "name": "xAI",
       "status": "degraded_performance",
       "is_available": true,
-      "latency_ms": 153.81,
+      "latency_ms": 200.66,
       "incident_count": 154,
       "active_incident_title": "[Grok Build: Automations] Degraded agent performance requests on Default and Grok models",
       "degraded_components": [],
-      "checked_at": "2026-12-29T08:48:20Z",
-      "updated_at": "2026-12-29T08:48:20Z"
+      "checked_at": "2026-12-29T09:48:26Z",
+      "updated_at": "2026-12-29T09:48:26Z"
     },
     {
       "provider": "mistral",
       "name": "Mistral",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 270.62,
+      "latency_ms": 98.11,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-29T08:48:20Z",
-      "updated_at": "2026-12-29T08:48:20Z"
+      "checked_at": "2026-12-29T09:48:26Z",
+      "updated_at": "2026-12-29T09:48:26Z"
     },
     {
       "provider": "deepseek",
       "name": "DeepSeek",
-      "status": "degraded_performance",
+      "status": "operational",
       "is_available": true,
-      "latency_ms": 293.21,
-      "incident_count": 1,
-      "active_incident_title": "DeepSeek 网页/API 性能下降（DeepSeek Web/API Degraded Performance）",
-      "degraded_components": [
-        "DeepSeek V4 Pro API服务(API Service)",
-        "DeepSeek V4.1 Flash API服务(API Service)",
-        "对话服务(Chatservice)"
-      ],
-      "checked_at": "2026-12-29T08:48:20Z",
-      "updated_at": "2026-12-29T08:48:20Z"
+      "latency_ms": 324.46,
+      "incident_count": 0,
+      "active_incident_title": null,
+      "degraded_components": [],
+      "checked_at": "2026-12-29T09:48:26Z",
+      "updated_at": "2026-12-29T09:48:26Z"
     },
     {
       "provider": "groq",
       "name": "Groq",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 214.57,
+      "latency_ms": 203.65,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-29T08:48:20Z",
-      "updated_at": "2026-12-29T08:48:20Z"
+      "checked_at": "2026-12-29T09:48:26Z",
+      "updated_at": "2026-12-29T09:48:26Z"
     },
     {
       "provider": "openrouter",
       "name": "OpenRouter",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 22.26,
+      "latency_ms": 21.79,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-29T08:48:20Z",
-      "updated_at": "2026-12-29T08:48:20Z"
+      "checked_at": "2026-12-29T09:48:26Z",
+      "updated_at": "2026-12-29T09:48:26Z"
     }
   ]
 }

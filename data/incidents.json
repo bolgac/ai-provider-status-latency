@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T08:48:20Z",
+  "updated_at": "2026-12-29T09:48:26Z",
   "count": 176,
   "incidents": [
     {
@@ -1556,10 +1556,10 @@
       "id": "urn:flashduty:change:7449690973320",
       "provider": "deepseek",
       "title": "DeepSeek 网页/API 性能下降（DeepSeek Web/API Degraded Performance）",
-      "status": "investigating",
-      "impact": "minor",
+      "status": "resolved",
+      "impact": "none",
       "started_at": "2026-12-29T08:41:36Z",
-      "resolved_at": null,
+      "resolved_at": "2026-12-29T08:41:36Z",
       "updated_at": "2026-12-29T08:41:36Z"
     },
     {
