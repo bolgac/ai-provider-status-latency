@@ -1,9 +1,9 @@
 provider,name,status,is_available,latency_ms,incident_count,active_incident_title,degraded_components,checked_at,updated_at
-openai,OpenAI,operational,true,151.12,0,,,2026-12-29T07:48:14Z,2026-12-29T07:48:14Z
-anthropic,Anthropic,operational,true,8.76,0,,,2026-12-29T07:48:14Z,2026-12-29T07:48:14Z
-google,Google Gemini / Vertex AI,operational,true,103.22,0,,,2026-12-29T07:48:14Z,2026-12-29T07:48:14Z
-xai,xAI,degraded_performance,true,171.14,154,[Grok Build: Automations] Degraded agent performance requests on Default and Grok models,,2026-12-29T07:48:14Z,2026-12-29T07:48:14Z
-mistral,Mistral,operational,true,90.88,0,,,2026-12-29T07:48:14Z,2026-12-29T07:48:14Z
-deepseek,DeepSeek,degraded_performance,true,295.01,1,DeepSeek 网页/API 性能下降（DeepSeek Web/API Degraded Performance）,DeepSeek V4 Pro API服务(API Service)|DeepSeek V4.1 Flash API服务(API Service)|搜索服务(Search Service),2026-12-29T07:48:14Z,2026-12-29T07:48:14Z
-groq,Groq,operational,true,201.27,0,,,2026-12-29T07:48:14Z,2026-12-29T07:48:14Z
-openrouter,OpenRouter,operational,true,23.35,0,,,2026-12-29T07:48:14Z,2026-12-29T07:48:14Z
+openai,OpenAI,operational,true,229.37,0,,,2026-12-29T08:48:20Z,2026-12-29T08:48:20Z
+anthropic,Anthropic,operational,true,9.63,0,,,2026-12-29T08:48:20Z,2026-12-29T08:48:20Z
+google,Google Gemini / Vertex AI,operational,true,114.92,0,,,2026-12-29T08:48:20Z,2026-12-29T08:48:20Z
+xai,xAI,degraded_performance,true,153.81,154,[Grok Build: Automations] Degraded agent performance requests on Default and Grok models,,2026-12-29T08:48:20Z,2026-12-29T08:48:20Z
+mistral,Mistral,operational,true,270.62,0,,,2026-12-29T08:48:20Z,2026-12-29T08:48:20Z
+deepseek,DeepSeek,degraded_performance,true,293.21,1,DeepSeek 网页/API 性能下降（DeepSeek Web/API Degraded Performance）,DeepSeek V4 Pro API服务(API Service)|DeepSeek V4.1 Flash API服务(API Service)|对话服务(Chatservice),2026-12-29T08:48:20Z,2026-12-29T08:48:20Z
+groq,Groq,operational,true,214.57,0,,,2026-12-29T08:48:20Z,2026-12-29T08:48:20Z
+openrouter,OpenRouter,operational,true,22.26,0,,,2026-12-29T08:48:20Z,2026-12-29T08:48:20Z
