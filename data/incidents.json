@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T15:53:19Z",
-  "count": 178,
+  "updated_at": "2026-12-31T16:53:25Z",
+  "count": 180,
   "incidents": [
     {
       "id": "41E5S3mkTGDfkZuJZH5k",
@@ -11,6 +11,26 @@
       "started_at": "2026-02-27T12:37:00Z",
       "resolved_at": "2026-02-27T14:35:00Z",
       "updated_at": "2026-03-09T05:25:43Z"
+    },
+    {
+      "id": "ps_1766138a27a90285",
+      "provider": "xai",
+      "title": "[Grok Build: Terminal UI] Sign-in failing for Paid Users across X, grok.com, and the Grok Build command-line tool",
+      "status": "investigating",
+      "impact": "none",
+      "started_at": "2026-12-31T15:54:14Z",
+      "resolved_at": null,
+      "updated_at": "2026-12-31T15:54:14Z"
+    },
+    {
+      "id": "ps_1766138a27a90285",
+      "provider": "xai",
+      "title": "[Grok: grok.com] Sign-in failing for Paid Users across X, grok.com, and the Grok Build command-line tool",
+      "status": "investigating",
+      "impact": "none",
+      "started_at": "2026-12-31T15:54:14Z",
+      "resolved_at": null,
+      "updated_at": "2026-12-31T15:54:14Z"
     },
     {
       "id": "ps_200b237c69c32d0c",
