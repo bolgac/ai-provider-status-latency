@@ -1,9 +1,9 @@
 provider,name,status,is_available,latency_ms,incident_count,active_incident_title,degraded_components,checked_at,updated_at
-openai,OpenAI,operational,true,186.73,0,,,2026-12-30T23:51:57Z,2026-12-30T23:51:57Z
-anthropic,Anthropic,operational,true,23.29,0,,,2026-12-30T23:51:57Z,2026-12-30T23:51:57Z
-google,Google Gemini / Vertex AI,operational,true,113.21,0,,,2026-12-30T23:51:57Z,2026-12-30T23:51:57Z
-xai,xAI,degraded_performance,true,218.19,156,[Grok API: Voice] Elevated errors for Voice and Grok Build,,2026-12-30T23:51:57Z,2026-12-30T23:51:57Z
-mistral,Mistral,operational,true,143.84,0,,,2026-12-30T23:51:57Z,2026-12-30T23:51:57Z
-deepseek,DeepSeek,operational,true,392.19,0,,,2026-12-30T23:51:57Z,2026-12-30T23:51:57Z
-groq,Groq,operational,true,193.25,0,,,2026-12-30T23:51:57Z,2026-12-30T23:51:57Z
-openrouter,OpenRouter,operational,true,25.07,0,,,2026-12-30T23:51:57Z,2026-12-30T23:51:57Z
+openai,OpenAI,operational,true,215.92,0,,,2026-12-31T01:52:07Z,2026-12-31T01:52:07Z
+anthropic,Anthropic,operational,true,12.41,0,,,2026-12-31T01:52:07Z,2026-12-31T01:52:07Z
+google,Google Gemini / Vertex AI,operational,true,103.64,0,,,2026-12-31T01:52:07Z,2026-12-31T01:52:07Z
+xai,xAI,degraded_performance,true,199.51,156,[Grok API: Voice] Elevated errors for Voice and Grok Build,,2026-12-31T01:52:07Z,2026-12-31T01:52:07Z
+mistral,Mistral,operational,true,99.26,0,,,2026-12-31T01:52:07Z,2026-12-31T01:52:07Z
+deepseek,DeepSeek,operational,true,289.76,0,,,2026-12-31T01:52:07Z,2026-12-31T01:52:07Z
+groq,Groq,operational,true,190.57,0,,,2026-12-31T01:52:07Z,2026-12-31T01:52:07Z
+openrouter,OpenRouter,operational,true,21.58,0,,,2026-12-31T01:52:07Z,2026-12-31T01:52:07Z
