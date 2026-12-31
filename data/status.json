@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T16:53:25Z",
-  "checked_at": "2026-12-31T16:53:25Z",
+  "updated_at": "2026-12-31T17:53:32Z",
+  "checked_at": "2026-12-31T17:53:32Z",
   "count": 8,
   "providers": [
     {
@@ -8,96 +8,98 @@
       "name": "OpenAI",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 187.8,
+      "latency_ms": 214.54,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-31T16:53:25Z",
-      "updated_at": "2026-12-31T16:53:25Z"
+      "checked_at": "2026-12-31T17:53:32Z",
+      "updated_at": "2026-12-31T17:53:32Z"
     },
     {
       "provider": "anthropic",
       "name": "Anthropic",
-      "status": "operational",
+      "status": "degraded_performance",
       "is_available": true,
-      "latency_ms": 9.01,
-      "incident_count": 0,
-      "active_incident_title": null,
-      "degraded_components": [],
-      "checked_at": "2026-12-31T16:53:25Z",
-      "updated_at": "2026-12-31T16:53:25Z"
+      "latency_ms": 11.74,
+      "incident_count": 1,
+      "active_incident_title": "Some purchases in the Claude iOS app failed or were delayed",
+      "degraded_components": [
+        "claude.ai"
+      ],
+      "checked_at": "2026-12-31T17:53:32Z",
+      "updated_at": "2026-12-31T17:53:32Z"
     },
     {
       "provider": "google",
       "name": "Google Gemini / Vertex AI",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 184.68,
+      "latency_ms": 111.75,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-31T16:53:25Z",
-      "updated_at": "2026-12-31T16:53:25Z"
+      "checked_at": "2026-12-31T17:53:32Z",
+      "updated_at": "2026-12-31T17:53:32Z"
     },
     {
       "provider": "xai",
       "name": "xAI",
       "status": "degraded_performance",
       "is_available": true,
-      "latency_ms": 203.27,
+      "latency_ms": 221.94,
       "incident_count": 158,
       "active_incident_title": "[Grok Build: Terminal UI] Sign-in failing for Paid Users across X, grok.com, and the Grok Build command-line tool",
       "degraded_components": [],
-      "checked_at": "2026-12-31T16:53:25Z",
-      "updated_at": "2026-12-31T16:53:25Z"
+      "checked_at": "2026-12-31T17:53:32Z",
+      "updated_at": "2026-12-31T17:53:32Z"
     },
     {
       "provider": "mistral",
       "name": "Mistral",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 103.47,
+      "latency_ms": 103.74,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-31T16:53:25Z",
-      "updated_at": "2026-12-31T16:53:25Z"
+      "checked_at": "2026-12-31T17:53:32Z",
+      "updated_at": "2026-12-31T17:53:32Z"
     },
     {
       "provider": "deepseek",
       "name": "DeepSeek",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 301.27,
+      "latency_ms": 302.37,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-31T16:53:25Z",
-      "updated_at": "2026-12-31T16:53:25Z"
+      "checked_at": "2026-12-31T17:53:32Z",
+      "updated_at": "2026-12-31T17:53:32Z"
     },
     {
       "provider": "groq",
       "name": "Groq",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 197.63,
+      "latency_ms": 197.81,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-31T16:53:25Z",
-      "updated_at": "2026-12-31T16:53:25Z"
+      "checked_at": "2026-12-31T17:53:32Z",
+      "updated_at": "2026-12-31T17:53:32Z"
     },
     {
       "provider": "openrouter",
       "name": "OpenRouter",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 22.23,
+      "latency_ms": 22.17,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-31T16:53:25Z",
-      "updated_at": "2026-12-31T16:53:25Z"
+      "checked_at": "2026-12-31T17:53:32Z",
+      "updated_at": "2026-12-31T17:53:32Z"
     }
   ]
 }
