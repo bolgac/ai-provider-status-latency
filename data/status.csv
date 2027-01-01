@@ -1,9 +1,9 @@
 provider,name,status,is_available,latency_ms,incident_count,active_incident_title,degraded_components,checked_at,updated_at
-openai,OpenAI,operational,true,213.13,0,,,2027-01-01T03:54:25Z,2027-01-01T03:54:25Z
-anthropic,Anthropic,operational,true,8.6,0,,,2027-01-01T03:54:25Z,2027-01-01T03:54:25Z
-google,Google Gemini / Vertex AI,operational,true,108.26,0,,,2027-01-01T03:54:25Z,2027-01-01T03:54:25Z
-xai,xAI,degraded_performance,true,145.78,158,"[Grok Build: Terminal UI] Sign-in failing for Paid Users across X, grok.com, and the Grok Build command-line tool",,2027-01-01T03:54:25Z,2027-01-01T03:54:25Z
-mistral,Mistral,operational,true,96.92,0,,,2027-01-01T03:54:25Z,2027-01-01T03:54:25Z
-deepseek,DeepSeek,operational,true,297.24,0,,,2027-01-01T03:54:25Z,2027-01-01T03:54:25Z
-groq,Groq,operational,true,198.27,0,,,2027-01-01T03:54:25Z,2027-01-01T03:54:25Z
-openrouter,OpenRouter,operational,true,22.93,0,,,2027-01-01T03:54:25Z,2027-01-01T03:54:25Z
+openai,OpenAI,operational,true,177.54,0,,,2027-01-01T05:54:35Z,2027-01-01T05:54:35Z
+anthropic,Anthropic,operational,true,8.73,0,,,2027-01-01T05:54:35Z,2027-01-01T05:54:35Z
+google,Google Gemini / Vertex AI,operational,true,102.99,0,,,2027-01-01T05:54:35Z,2027-01-01T05:54:35Z
+xai,xAI,degraded_performance,true,196.59,158,"[Grok Build: Terminal UI] Sign-in failing for Paid Users across X, grok.com, and the Grok Build command-line tool",,2027-01-01T05:54:35Z,2027-01-01T05:54:35Z
+mistral,Mistral,operational,true,106.33,0,,,2027-01-01T05:54:35Z,2027-01-01T05:54:35Z
+deepseek,DeepSeek,operational,true,297.67,0,,,2027-01-01T05:54:35Z,2027-01-01T05:54:35Z
+groq,Groq,operational,true,198.83,0,,,2027-01-01T05:54:35Z,2027-01-01T05:54:35Z
+openrouter,OpenRouter,operational,true,22.0,0,,,2027-01-01T05:54:35Z,2027-01-01T05:54:35Z
