@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T11:55:04Z",
-  "checked_at": "2027-01-01T11:55:04Z",
+  "updated_at": "2027-01-01T13:55:14Z",
+  "checked_at": "2027-01-01T13:55:14Z",
   "count": 8,
   "providers": [
     {
@@ -8,96 +8,96 @@
       "name": "OpenAI",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 172.09,
+      "latency_ms": 180.78,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2027-01-01T11:55:04Z",
-      "updated_at": "2027-01-01T11:55:04Z"
+      "checked_at": "2027-01-01T13:55:14Z",
+      "updated_at": "2027-01-01T13:55:14Z"
     },
     {
       "provider": "anthropic",
       "name": "Anthropic",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 8.39,
+      "latency_ms": 9.62,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2027-01-01T11:55:04Z",
-      "updated_at": "2027-01-01T11:55:04Z"
+      "checked_at": "2027-01-01T13:55:14Z",
+      "updated_at": "2027-01-01T13:55:14Z"
     },
     {
       "provider": "google",
       "name": "Google Gemini / Vertex AI",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 122.21,
+      "latency_ms": 108.16,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2027-01-01T11:55:04Z",
-      "updated_at": "2027-01-01T11:55:04Z"
+      "checked_at": "2027-01-01T13:55:14Z",
+      "updated_at": "2027-01-01T13:55:14Z"
     },
     {
       "provider": "xai",
       "name": "xAI",
       "status": "degraded_performance",
       "is_available": true,
-      "latency_ms": 147.47,
+      "latency_ms": 140.97,
       "incident_count": 156,
       "active_incident_title": "[Grok Build: Terminal UI] Sign-in failing for Paid Users across X, grok.com, and the Grok Build command-line tool",
       "degraded_components": [],
-      "checked_at": "2027-01-01T11:55:04Z",
-      "updated_at": "2027-01-01T11:55:04Z"
+      "checked_at": "2027-01-01T13:55:14Z",
+      "updated_at": "2027-01-01T13:55:14Z"
     },
     {
       "provider": "mistral",
       "name": "Mistral",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 100.46,
+      "latency_ms": 90.93,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2027-01-01T11:55:04Z",
-      "updated_at": "2027-01-01T11:55:04Z"
+      "checked_at": "2027-01-01T13:55:14Z",
+      "updated_at": "2027-01-01T13:55:14Z"
     },
     {
       "provider": "deepseek",
       "name": "DeepSeek",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 404.0,
+      "latency_ms": 289.46,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2027-01-01T11:55:04Z",
-      "updated_at": "2027-01-01T11:55:04Z"
+      "checked_at": "2027-01-01T13:55:14Z",
+      "updated_at": "2027-01-01T13:55:14Z"
     },
     {
       "provider": "groq",
       "name": "Groq",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 199.74,
+      "latency_ms": 198.97,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2027-01-01T11:55:04Z",
-      "updated_at": "2027-01-01T11:55:04Z"
+      "checked_at": "2027-01-01T13:55:14Z",
+      "updated_at": "2027-01-01T13:55:14Z"
     },
     {
       "provider": "openrouter",
       "name": "OpenRouter",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 28.35,
+      "latency_ms": 21.72,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2027-01-01T11:55:04Z",
-      "updated_at": "2027-01-01T11:55:04Z"
+      "checked_at": "2027-01-01T13:55:14Z",
+      "updated_at": "2027-01-01T13:55:14Z"
     }
   ]
 }
