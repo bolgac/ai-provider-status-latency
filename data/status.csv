@@ -1,9 +1,9 @@
 provider,name,status,is_available,latency_ms,incident_count,active_incident_title,degraded_components,checked_at,updated_at
-openai,OpenAI,operational,true,206.28,0,,,2027-01-01T00:54:09Z,2027-01-01T00:54:09Z
-anthropic,Anthropic,degraded_performance,true,10.34,1,Some purchases in the Claude iOS app failed or were delayed,claude.ai,2027-01-01T00:54:09Z,2027-01-01T00:54:09Z
-google,Google Gemini / Vertex AI,operational,true,112.89,0,,,2027-01-01T00:54:09Z,2027-01-01T00:54:09Z
-xai,xAI,degraded_performance,true,154.98,158,"[Grok Build: Terminal UI] Sign-in failing for Paid Users across X, grok.com, and the Grok Build command-line tool",,2027-01-01T00:54:09Z,2027-01-01T00:54:09Z
-mistral,Mistral,operational,true,105.05,0,,,2027-01-01T00:54:09Z,2027-01-01T00:54:09Z
-deepseek,DeepSeek,operational,true,293.23,0,,,2027-01-01T00:54:09Z,2027-01-01T00:54:09Z
-groq,Groq,operational,true,198.02,0,,,2027-01-01T00:54:09Z,2027-01-01T00:54:09Z
-openrouter,OpenRouter,operational,true,26.16,0,,,2027-01-01T00:54:09Z,2027-01-01T00:54:09Z
+openai,OpenAI,operational,true,154.69,0,,,2027-01-01T02:54:19Z,2027-01-01T02:54:19Z
+anthropic,Anthropic,degraded_performance,true,9.04,1,Some purchases in the Claude iOS app failed or were delayed,claude.ai,2027-01-01T02:54:19Z,2027-01-01T02:54:19Z
+google,Google Gemini / Vertex AI,operational,true,102.2,0,,,2027-01-01T02:54:19Z,2027-01-01T02:54:19Z
+xai,xAI,degraded_performance,true,157.46,158,"[Grok Build: Terminal UI] Sign-in failing for Paid Users across X, grok.com, and the Grok Build command-line tool",,2027-01-01T02:54:19Z,2027-01-01T02:54:19Z
+mistral,Mistral,operational,true,80.62,0,,,2027-01-01T02:54:19Z,2027-01-01T02:54:19Z
+deepseek,DeepSeek,operational,true,375.39,0,,,2027-01-01T02:54:19Z,2027-01-01T02:54:19Z
+groq,Groq,operational,true,222.33,0,,,2027-01-01T02:54:19Z,2027-01-01T02:54:19Z
+openrouter,OpenRouter,operational,true,32.2,0,,,2027-01-01T02:54:19Z,2027-01-01T02:54:19Z
