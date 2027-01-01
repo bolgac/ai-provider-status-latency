@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T05:54:35Z",
-  "count": 180,
+  "updated_at": "2027-01-01T07:54:45Z",
+  "count": 178,
   "incidents": [
     {
       "id": "41E5S3mkTGDfkZuJZH5k",
@@ -1571,26 +1571,6 @@
       "started_at": "2026-10-06T12:40:51Z",
       "resolved_at": null,
       "updated_at": "2026-10-06T12:40:51Z"
-    },
-    {
-      "id": "tjs10pzx9qxg",
-      "provider": "xai",
-      "title": "[Grok Bot] Investigating service degradation — Grok Bot and Review Agents",
-      "status": "investigating",
-      "impact": "none",
-      "started_at": "2026-10-03T06:50:57Z",
-      "resolved_at": null,
-      "updated_at": "2026-10-03T06:50:57Z"
-    },
-    {
-      "id": "tjs10pzx9qxg",
-      "provider": "xai",
-      "title": "[Grok Build: Review Agents] Investigating service degradation — Grok Bot and Review Agents",
-      "status": "investigating",
-      "impact": "none",
-      "started_at": "2026-10-03T06:50:57Z",
-      "resolved_at": null,
-      "updated_at": "2026-10-03T06:50:57Z"
     },
     {
       "id": "urn:flashduty:change:7450284270117",
