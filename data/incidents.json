@@ -1,17 +1,7 @@
 {
-  "updated_at": "2027-01-01T02:54:19Z",
-  "count": 181,
+  "updated_at": "2027-01-01T03:54:25Z",
+  "count": 180,
   "incidents": [
-    {
-      "id": "69zc2j27fhhf",
-      "provider": "anthropic",
-      "title": "Some purchases in the Claude iOS app failed or were delayed",
-      "status": "monitoring",
-      "impact": "minor",
-      "started_at": "2026-12-31T17:31:41Z",
-      "resolved_at": null,
-      "updated_at": "2026-12-31T19:32:16Z"
-    },
     {
       "id": "41E5S3mkTGDfkZuJZH5k",
       "provider": "google",
