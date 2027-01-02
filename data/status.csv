@@ -1,9 +1,9 @@
 provider,name,status,is_available,latency_ms,incident_count,active_incident_title,degraded_components,checked_at,updated_at
-openai,OpenAI,operational,true,153.06,0,,,2027-01-02T08:57:01Z,2027-01-02T08:57:01Z
-anthropic,Anthropic,operational,true,11.79,0,,,2027-01-02T08:57:01Z,2027-01-02T08:57:01Z
-google,Google Gemini / Vertex AI,operational,true,106.93,0,,,2027-01-02T08:57:01Z,2027-01-02T08:57:01Z
-xai,xAI,degraded_performance,true,161.13,157,[Grok: Grok in X] Some Grok replies on X are delayed or missing,,2027-01-02T08:57:01Z,2027-01-02T08:57:01Z
-mistral,Mistral,operational,true,84.67,0,,,2027-01-02T08:57:01Z,2027-01-02T08:57:01Z
-deepseek,DeepSeek,operational,true,298.14,0,,,2027-01-02T08:57:01Z,2027-01-02T08:57:01Z
-groq,Groq,operational,true,195.52,0,,,2027-01-02T08:57:01Z,2027-01-02T08:57:01Z
-openrouter,OpenRouter,operational,true,23.37,0,,,2027-01-02T08:57:01Z,2027-01-02T08:57:01Z
+openai,OpenAI,operational,true,182.65,0,,,2027-01-02T10:57:11Z,2027-01-02T10:57:11Z
+anthropic,Anthropic,operational,true,8.32,0,,,2027-01-02T10:57:11Z,2027-01-02T10:57:11Z
+google,Google Gemini / Vertex AI,operational,true,104.92,0,,,2027-01-02T10:57:11Z,2027-01-02T10:57:11Z
+xai,xAI,degraded_performance,true,225.73,157,[Grok: Grok in X] Some Grok replies on X are delayed or missing,,2027-01-02T10:57:11Z,2027-01-02T10:57:11Z
+mistral,Mistral,operational,true,79.37,0,,,2027-01-02T10:57:11Z,2027-01-02T10:57:11Z
+deepseek,DeepSeek,operational,true,295.74,0,,,2027-01-02T10:57:11Z,2027-01-02T10:57:11Z
+groq,Groq,operational,true,197.5,0,,,2027-01-02T10:57:11Z,2027-01-02T10:57:11Z
+openrouter,OpenRouter,operational,true,23.27,0,,,2027-01-02T10:57:11Z,2027-01-02T10:57:11Z
